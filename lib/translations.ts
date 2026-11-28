@@ -1,3 +1,4 @@
+
 export type Lang = "ka" | "en" | "ja";
 
 export const LANGS: { code: Lang; label: string }[] = [
@@ -6,8 +7,6 @@ export const LANGS: { code: Lang; label: string }[] = [
   { code: "ja", label: "JA" },
 ];
 
-// The official Georgian and Japanese names do not exist yet,
-// so the English name is used in all three languages. Change here once approved.
 export const ASSOCIATION_NAME: Record<Lang, string> = {
   ka: "Georgia–Japan Research Association",
   en: "Georgia–Japan Research Association",
@@ -15,9 +14,17 @@ export const ASSOCIATION_NAME: Record<Lang, string> = {
 };
 
 type Dict = {
-  nav: { home: string; articles: string; about: string; students: string; contact: string };
+  nav: {
+    home: string;
+    articles: string;
+    research: string;
+    about: string;
+    students: string;
+    contact: string;
+  };
   hero: { title: string; mission: string };
   articles: { title: string; empty: string };
+  research: { title: string; body: string; button: string };
   about: { title: string; body: string };
   students: { title: string; body: string };
   contact: { title: string; empty: string };
@@ -28,6 +35,7 @@ export const translations: Record<Lang, Dict> = {
     nav: {
       home: "Home",
       articles: "Articles",
+      research: "Research & Survey",
       about: "About",
       students: "For Students",
       contact: "Contact",
@@ -40,6 +48,11 @@ export const translations: Record<Lang, Dict> = {
     articles: {
       title: "Journal Articles",
       empty: "Articles will be published here soon.",
+    },
+    research: {
+      title: "Research & Survey",
+      body: "Help us understand how people find academic and research sources. Your responses will support our research initiative.",
+      button: "Open the survey",
     },
     about: {
       title: "About the Association",
@@ -59,6 +72,7 @@ export const translations: Record<Lang, Dict> = {
     nav: {
       home: "მთავარი",
       articles: "სტატიები",
+      research: "კვლევა და გამოკითხვა",
       about: "ჩვენ შესახებ",
       students: "სტუდენტებისთვის",
       contact: "კონტაქტი",
@@ -71,6 +85,11 @@ export const translations: Record<Lang, Dict> = {
     articles: {
       title: "სამეცნიერო სტატიები",
       empty: "სტატიები მალე გამოქვეყნდება.",
+    },
+    research: {
+      title: "კვლევა და გამოკითხვა",
+      body: "დაგვეხმარეთ გავიგოთ, როგორ ეძებენ ადამიანები აკადემიურ და კვლევით წყაროებს. თქვენი პასუხები ხელს შეუწყობს ჩვენს კვლევით ინიციატივას.",
+      button: "გამოკითხვის გახსნა",
     },
     about: {
       title: "ასოციაციის შესახებ",
@@ -86,11 +105,11 @@ export const translations: Record<Lang, Dict> = {
     },
   },
 
-  // Working translation: have a Japanese speaker review it before publishing.
   ja: {
     nav: {
       home: "ホーム",
       articles: "論文",
+      research: "研究・アンケート",
       about: "協会について",
       students: "学生・若手研究者の方へ",
       contact: "お問い合わせ",
@@ -103,6 +122,11 @@ export const translations: Record<Lang, Dict> = {
     articles: {
       title: "学術誌の論文",
       empty: "論文は近日中に公開されます。",
+    },
+    research: {
+      title: "研究・アンケート",
+      body: "学術資料や研究資料の探し方について、ぜひご意見をお聞かせください。皆さまの回答は本研究活動に役立ちます。",
+      button: "アンケートを開く",
     },
     about: {
       title: "協会について",
