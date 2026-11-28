@@ -54,6 +54,8 @@ const copy = {
     contactKicker: "Start a conversation",
     contactBody: "Interested in research, academic cooperation or student opportunities? We welcome thoughtful enquiries and ideas.",
     email: "Email the association",
+    emailLabel: "Email",
+    facebookLabel: "Follow us on Facebook",
     comingSoon: "More information will be shared soon.",
     footer: "Research • Education • Cultural exchange",
     scroll: "Scroll to explore",
@@ -92,6 +94,8 @@ const copy = {
     contactKicker: "დავიწყოთ საუბარი",
     contactBody: "გაინტერესებთ კვლევა, აკადემიური თანამშრომლობა ან სტუდენტებისთვის განკუთვნილი შესაძლებლობები? სიამოვნებით გავეცნობით თქვენს შეკითხვებსა და იდეებს.",
     email: "მოგვწერეთ",
+    emailLabel: "ელფოსტა",
+    facebookLabel: "Facebook-ზე გვიპოვეთ",
     comingSoon: "დამატებითი ინფორმაცია მალე გამოქვეყნდება.",
     footer: "კვლევა • განათლება • კულტურული გაცვლა",
     scroll: "დაათვალიერეთ საიტი",
@@ -130,6 +134,8 @@ const copy = {
     contactKicker: "お問い合わせ",
     contactBody: "研究、学術協力、学生向けの機会にご関心がありますか。ご質問やアイデアをお待ちしています。",
     email: "協会にメールする",
+    emailLabel: "メール",
+    facebookLabel: "Facebookをフォロー",
     comingSoon: "詳細は近日公開予定です。",
     footer: "研究 • 教育 • 文化交流",
     scroll: "詳しく見る",
@@ -348,7 +354,22 @@ export default function Page() {
         {section === "contact" && (
           <section className="inner-page section-wrap">
             <div className="page-kicker">05 / CONTACT</div><h1>{t.contact.title}<span className="hero-period">.</span></h1>
-            <div className="contact-panel"><span className="mini-label">{c.contactKicker}</span><p className="editorial-lead">{c.contactBody}</p><p className="editorial-body muted">{t.contact.empty}</p></div>
+            <div className="contact-panel">
+              <span className="mini-label">{c.contactKicker}</span>
+              <p className="editorial-lead">{c.contactBody}</p>
+              <div className="contact-links">
+                <a className="contact-link" href="mailto:contact.gjajs@gmail.com">
+                  <span className="contact-link-icon" aria-hidden="true">✉</span>
+                  <span><small>{c.emailLabel}</small><strong>contact.gjajs@gmail.com</strong></span>
+                  <span className="contact-link-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a className="contact-link" href="https://www.facebook.com/share/19vsWXkofA/" target="_blank" rel="noopener noreferrer">
+                  <span className="contact-link-icon" aria-hidden="true">f</span>
+                  <span><small>{c.facebookLabel}</small><strong>Facebook</strong></span>
+                  <span className="contact-link-arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
           </section>
         )}
       </main>
