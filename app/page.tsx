@@ -140,6 +140,7 @@ const sectionIds: Section[] = ["home", "articles", "about", "students", "contact
 
 export default function Page() {
   const [lang, setLang] = useState<Lang>("en");
+  const [currentYear, setCurrentYear] = useState("2026");
   const [section, setSection] = useState<Section>("home");
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<PaperItem[]>([]);
@@ -156,6 +157,10 @@ export default function Page() {
   useEffect(() => {
     document.documentElement.lang = lang;
   }, [lang]);
+
+  useEffect(() => {
+    setCurrentYear(String(new Date().getFullYear()));
+  }, []);
 
   const navigate = (id: Section) => {
     setSection(id);
@@ -355,7 +360,7 @@ export default function Page() {
         )}
       </main>
 
-      <footer className="site-footer"><a className="footer-brand" href="#" onClick={(event) => { event.preventDefault(); navigate("home"); }}>{ASSOCIATION_NAME[lang]}</a><span>{c.footer}</span><span>© {new Date().getFullYear()} GJRA</span></footer>
+      <footer className="site-footer"><a className="footer-brand" href="#" onClick={(event) => { event.preventDefault(); navigate("home"); }}>{ASSOCIATION_NAME[lang]}</a><span>{c.footer}</span><span>© {currentYear} GJRA</span></footer>
     </div>
   );
 }
