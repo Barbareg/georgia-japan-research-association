@@ -56,6 +56,7 @@ const copy = {
     email: "Email the association",
     emailLabel: "Email",
     facebookLabel: "Follow us on Facebook",
+    phoneLabel: "Phone",
     comingSoon: "More information will be shared soon.",
     footer: "Research • Education • Cultural exchange",
     scroll: "Scroll to explore",
@@ -96,6 +97,7 @@ const copy = {
     email: "მოგვწერეთ",
     emailLabel: "ელფოსტა",
     facebookLabel: "Facebook-ზე გვიპოვეთ",
+    phoneLabel: "ტელეფონი",
     comingSoon: "დამატებითი ინფორმაცია მალე გამოქვეყნდება.",
     footer: "კვლევა • განათლება • კულტურული გაცვლა",
     scroll: "დაათვალიერეთ საიტი",
@@ -136,6 +138,7 @@ const copy = {
     email: "協会にメールする",
     emailLabel: "メール",
     facebookLabel: "Facebookをフォロー",
+    phoneLabel: "電話",
     comingSoon: "詳細は近日公開予定です。",
     footer: "研究 • 教育 • 文化交流",
     scroll: "詳しく見る",
@@ -361,6 +364,11 @@ export default function Page() {
                 <a className="contact-link" href="mailto:contact.gjajs@gmail.com">
                   <span className="contact-link-icon" aria-hidden="true">✉</span>
                   <span><small>{c.emailLabel}</small><strong>contact.gjajs@gmail.com</strong></span>
+                  <span className="contact-link-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a className="contact-link" href="tel:+995551155720">
+                  <span className="contact-link-icon" aria-hidden="true">☎</span>
+                  <span><small>{c.phoneLabel}</small><strong>+995 551 15 57 20</strong></span>
                   <span className="contact-link-arrow" aria-hidden="true">↗</span>
                 </a>
                 <a className="contact-link" href="https://www.facebook.com/share/19vsWXkofA/" target="_blank" rel="noopener noreferrer">
