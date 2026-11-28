@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import {
   LANGS,
   ASSOCIATION_NAME,
@@ -152,6 +152,10 @@ export default function Page() {
 
   const t = translations[lang];
   const c = copy[lang];
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
 
   const navigate = (id: Section) => {
     setSection(id);
