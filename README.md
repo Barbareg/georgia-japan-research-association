@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Georgia–Japan Research Association
 
-## Getting Started
+აკადემიური და კვლევითი პორტალი (`KA / EN / JA` მხარდაჭერით), რომელიც ეხმარება მომხმარებლებს საქართველო–იაპონიისა და კვლევითი თემების ირგვლივ სამეცნიერო წყაროების მოძიებაში.
 
-First, run the development server:
+## Live ბმული
+- **Production:** https://georgia-japan-research-association-henna.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ტექნიკური არქიტექტურა და ნაკადი
+- **Frontend & Backend:** Next.js, TypeScript
+- **ჰოსტინგი:** Vercel
+- **მონაცემთა წყაროები და სერვისები:**
+  - OpenAlex API
+  - CrossRef API
+  - Gemini API (კონფიგურირებულია server-side გარემოს ცვლადით)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### მუშაობის ნაკადი (`INPUT -> PROCESS -> OUTPUT`)
+- **INPUT:** მომხმარებელი ირჩევს ენას (`KA / EN / JA`) და შეჰყავს საძიებო სიტყვა/ფრაზა.
+- **PROCESS:** სერვერული endpoint ამუშავებს მოთხოვნას და მიმართავს OpenAlex-ს (საჭიროებისას CrossRef fallback-ით).
+- **OUTPUT:** მომხმარებელი იღებს შესაბამისი სამეცნიერო წყაროების/ნაშრომების ჩამონათვალს.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ტესტირება და რეალური სტატუსი
+- **მუშა ფუნქციონალი:** საიტი ატვირთულია და მუშაობს Production-ში; ძიება (`OpenAlex` / `CrossRef`) გამართულია.
+- **დაფიქსირებული შეზღუდვა:** AI შეჯამების ფუნქციაზე ტესტირებისას ფიქსირდება სერვერთან კავშირის შეცდომა — ეს ფუნქცია ამ ეტაპზე გამართული არ არის და მითითებულია როგორც რეალური შეზღუდვა.
+- **გამოკითხვა / კვლევის მონაცემები:** რეალური გამოკითხვის მონაცემები ჯერ სრულად დამატებული არ არის (მცირე ან არარეპრეზენტაციული შერჩევა მთელ ბაზარს არ წარმოადგენს).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## უსაფრთხოება და შენიშვნები
+- `.env` ფაილი და API გასაღებები რეპოზიტორიაში არ არის განთავსებული; გამოიყენება მხოლოდ server-side environment variables.
+- პერსონალური მონაცემები (სახელები, ელფოსტები) შესაბამისი ნებართვის გარეშე არ ქვეყნდება.
