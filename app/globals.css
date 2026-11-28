@@ -38,12 +38,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
   position: relative; z-index: 5;
 }
 .brand { display: flex; align-items: center; gap: 13px; color: var(--ink); text-decoration: none; min-width: 245px; }
-.brand-mark {
-  width: 43px; height: 43px; display: grid; place-items: center; position: relative;
-  border: 1px solid #c9cbc6; border-radius: 50%; font-family: Georgia, serif; font-size: 21px;
-}
-.brand-mark span { transform: translateX(-3px); }
-.brand-mark i { position: absolute; right: 5px; bottom: 3px; color: var(--red); font-size: 14px; font-style: normal; }
+.brand-logo { width: 62px; height: 62px; object-fit: contain; flex: 0 0 auto; }
 .brand-name { display: flex; flex-direction: column; gap: 5px; font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 600; letter-spacing: -.2px; }
 .brand-name small { font-family: Arial, sans-serif; font-size: 8px; letter-spacing: 2.5px; color: var(--muted); font-weight: 500; }
 .brand-name small b { color: var(--red); padding: 0 4px; }
@@ -55,8 +50,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .language-switch { display: flex; gap: 3px; padding: 4px; border: 1px solid var(--line); border-radius: 3px; }
 .language { border: 0; background: transparent; color: #748087; padding: 6px 7px; font-size: 9px; letter-spacing: .7px; }
 .language.active { background: var(--navy); color: white; border-radius: 2px; }
-.hero { max-width: 1440px; margin: 0 auto; padding: 78px clamp(22px, 8vw, 124px) 0; position: relative; }
-.hero-copy { max-width: 670px; position: relative; z-index: 2; padding: 35px 0 56px; }
+.hero { max-width: none; margin: 0 auto; padding: 78px max(clamp(22px, 8vw, 124px), calc((100vw - 1192px) / 2)) 0; position: relative; isolation: isolate; color: #fff; background: #152c3b url("/images/japanese-wave.jpg") center 48% / cover no-repeat; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(8,25,39,.88) 0%, rgba(8,25,39,.72) 48%, rgba(8,25,39,.22) 100%); }
+.hero::after { content: ""; position: absolute; inset: auto 0 0; height: 150px; z-index: -1; background: linear-gradient(0deg, rgba(8,25,39,.65), transparent); }
+.hero-copy { max-width: 670px; position: relative; z-index: 2; padding: 35px 0 56px; color: #fff; }
 .eyebrow, .page-kicker, .mini-label, .section-index { color: var(--red); text-transform: uppercase; font-size: 9px; letter-spacing: 2.2px; font-weight: 700; }
 .eyebrow { display: flex; align-items: center; gap: 12px; }
 .eyebrow-line { width: 30px; height: 1px; background: var(--red); }
@@ -65,18 +62,18 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
   font-size: clamp(43px, 6.3vw, 83px); line-height: .99; letter-spacing: -3.8px; font-weight: 500;
 }
 .hero-period { color: var(--red); }
-.hero-lead { max-width: 550px; margin: 0 0 15px; font-family: Georgia, serif; font-size: clamp(19px, 2vw, 24px); line-height: 1.45; color: #34444d; }
-.hero-description { max-width: 540px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.9; }
+.hero-lead { max-width: 550px; margin: 0 0 15px; font-family: Georgia, serif; font-size: clamp(19px, 2vw, 24px); line-height: 1.45; color: #fff; }
+.hero-description { max-width: 540px; margin: 0; color: rgba(255,255,255,.82); font-size: 13px; line-height: 1.9; }
 .hero-actions { display: flex; align-items: center; gap: 25px; margin-top: 31px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 25px; min-height: 47px; padding: 0 19px; border: 1px solid transparent; font-size: 11px; transition: transform .2s ease, background .2s ease; }
 .button:hover { transform: translateY(-2px); }
 .button span { font-size: 16px; }
 .button-dark { background: var(--navy); color: white; }
 .button-dark:hover { background: #263f4d; }
-.button-quiet { background: transparent; color: var(--ink); border-color: transparent; padding-left: 0; }
-.hero-footnote { margin-top: 66px; display: flex; align-items: center; gap: 10px; color: #8a9294; font-size: 9px; letter-spacing: 1.3px; text-transform: uppercase; }
+.button-quiet { background: transparent; color: #fff; border-color: transparent; padding-left: 0; }
+.hero-footnote { margin-top: 66px; display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,.75); font-size: 9px; letter-spacing: 1.3px; text-transform: uppercase; }
 .red-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
-.hero-art { width: min(39vw, 470px); aspect-ratio: .88; position: absolute; right: clamp(22px, 8vw, 120px); top: 72px; background: #e8e4db; overflow: hidden; }
+.hero-art { display: none; }
 .art-grid { position: absolute; inset: 0; opacity: .34; background-image: linear-gradient(#9c9c91 1px, transparent 1px), linear-gradient(90deg, #9c9c91 1px, transparent 1px); background-size: 48px 48px; }
 .art-circle { position: absolute; width: 69%; aspect-ratio: 1; border-radius: 50%; background: #bd3440; top: 15%; left: 14%; display: grid; place-items: center; box-shadow: 0 22px 50px #6e29301c; }
 .art-circle span { font-family: Georgia, serif; color: #fff; font-size: clamp(46px, 7vw, 84px); font-weight: 400; }
@@ -84,9 +81,9 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .art-caption { position: absolute; left: 22px; bottom: 22px; display: flex; flex-direction: column; gap: 6px; color: #4d585d; font-size: 8px; letter-spacing: 1.7px; }
 .art-caption b { color: var(--red); }
 .art-red-block { position: absolute; width: 14%; height: 14%; right: 0; bottom: 0; background: var(--navy); }
-.hero-bottom { border-top: 1px solid #d9dcd7; display: flex; align-items: center; gap: 17px; padding: 18px 0; color: #5f6b70; font-size: 8px; letter-spacing: 2px; }
+.hero-bottom { border-top: 1px solid rgba(255,255,255,.32); display: flex; align-items: center; gap: 17px; padding: 18px 0; color: rgba(255,255,255,.82); font-size: 8px; letter-spacing: 2px; }
 .bottom-rule { width: 55px; height: 1px; background: var(--red); }
-.bottom-note { margin-left: auto; color: #929a9b; letter-spacing: 1.4px; }
+.bottom-note { margin-left: auto; color: rgba(255,255,255,.66); letter-spacing: 1.4px; }
 .section-wrap { max-width: 1200px; margin: 0 auto; padding-left: clamp(22px, 7vw, 100px); padding-right: clamp(22px, 7vw, 100px); }
 .intro-section { display: grid; grid-template-columns: 1fr 2fr; gap: 50px; padding-top: 105px; padding-bottom: 95px; }
 .section-index { padding-top: 10px; color: var(--muted); }
@@ -152,7 +149,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .contact-panel { max-width: 760px; margin-top: 55px; padding: 42px; background: #eeefeb; border-top: 2px solid var(--red); }
 .contact-panel .editorial-lead { margin: 17px 0; }
 .site-footer { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px clamp(22px, 6vw, 100px); border-top: 1px solid var(--line); color: #7d888a; font-size: 9px; letter-spacing: .7px; }
-.footer-brand { color: var(--ink); text-decoration: none; font-family: Georgia, serif; font-size: 12px; }
+.footer-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: Georgia, serif; font-size: 12px; }
+.footer-brand img { width: 38px; height: 38px; object-fit: contain; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
 @media (max-width: 1050px) {
@@ -166,15 +164,15 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
   .site-header { padding-left: 20px; padding-right: 20px; }
   .brand { min-width: 0; }
   .brand-name { font-size: 12px; }
-  .brand-mark { width: 38px; height: 38px; }
+  .brand-logo { width: 48px; height: 48px; }
   .main-nav { gap: 21px; }
   .nav-link { white-space: nowrap; font-size: 11px; }
-  .hero { padding: 34px 22px 0; }
+  .hero { padding: 34px 22px 0; background-position: 56% center; }
   .hero-copy { max-width: 100%; padding: 16px 0 35px; }
   .hero h1 { max-width: 500px; font-size: clamp(42px, 12vw, 65px); letter-spacing: -2.6px; }
   .hero-lead { font-size: 20px; }
   .hero-description { font-size: 12px; }
-  .hero-art { position: relative; width: 100%; max-width: 420px; margin: 5px auto 0; right: auto; top: auto; opacity: 1; aspect-ratio: 1.12; }
+  .hero-art { display: none; }
   .art-circle { width: 60%; top: 12%; left: 18%; }
   .hero-footnote { margin-top: 35px; }
   .hero-bottom { gap: 10px; }
