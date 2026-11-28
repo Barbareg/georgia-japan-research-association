@@ -229,7 +229,7 @@ export default function Page() {
     <div className="site-shell">
       <header className="site-header">
         <a className="brand" href="#" onClick={(event) => { event.preventDefault(); navigate("home"); }}>
-          <span className="brand-mark" aria-hidden="true"><span>G</span><i>J</i></span>
+          <img className="brand-logo" src="/images/association-logo.jpg" alt="საქართველოსა და იაპონიის კვლევითი ასოციაციის ლოგო" />
           <span className="brand-name">{ASSOCIATION_NAME[lang]}<small>GEORGIA <b>×</b> JAPAN</small></span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
@@ -262,13 +262,6 @@ export default function Page() {
                   <button className="button button-quiet" onClick={() => navigate("articles")}>{c.discover}<span>→</span></button>
                 </div>
                 <div className="hero-footnote"><span className="red-dot" />{c.scroll}</div>
-              </div>
-              <div className="hero-art" aria-label="Abstract composition inspired by Georgia and Japan">
-                <div className="art-grid" />
-                <div className="art-circle"><span>日本</span></div>
-                <div className="art-vertical">GEORGIA&nbsp; — &nbsp;JAPAN</div>
-                <div className="art-caption"><b>01 / 03</b><span>SHARED PERSPECTIVES</span></div>
-                <div className="art-red-block" />
               </div>
               <div className="hero-bottom"><span>TBILISI</span><span className="bottom-rule" /><span>TOKYO</span><span className="bottom-note">ACADEMIC · CULTURAL · INTERNATIONAL</span></div>
             </section>
@@ -360,7 +353,7 @@ export default function Page() {
         )}
       </main>
 
-      <footer className="site-footer"><a className="footer-brand" href="#" onClick={(event) => { event.preventDefault(); navigate("home"); }}>{ASSOCIATION_NAME[lang]}</a><span>{c.footer}</span><span>© {currentYear} GJRA</span></footer>
+      <footer className="site-footer"><a className="footer-brand" href="#" onClick={(event) => { event.preventDefault(); navigate("home"); }}><img src="/images/association-logo.jpg" alt="" />{ASSOCIATION_NAME[lang]}</a><span>{c.footer}</span><span>© {currentYear} GJRA</span></footer>
     </div>
   );
 }
