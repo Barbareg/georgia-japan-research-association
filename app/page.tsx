@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import {
   LANGS,
   ASSOCIATION_NAME,
@@ -15,274 +15,374 @@ interface PaperItem {
   title: string;
   authors: string;
   year: string | number;
-  link?: string;
+  abstract?: string;
+  url?: string;
 }
+
+const copy = {
+  en: {
+    eyebrow: "Independent academic initiative",
+    explore: "Explore the association",
+    discover: "Discover research",
+    intro: "A meeting point for ideas, scholarship and cultural understanding.",
+    focus: "Research without borders",
+    focusBody: "Connecting perspectives on Japan and Georgia through rigorous inquiry, open knowledge and meaningful academic exchange.",
+    research: "Research & publications",
+    researchBody: "Find scholarly work across trusted academic indexes and explore ideas shaping contemporary research.",
+    exchange: "Academic exchange",
+    exchangeBody: "Encouraging dialogue and collaboration between researchers, educators and institutions in Georgia and Japan.",
+    next: "The next generation",
+    nextBody: "Supporting students and emerging scholars as they develop their interests, research skills and international outlook.",
+    discoverTitle: "Knowledge creates connection.",
+    discoverBody: "We bring together curiosity about Japan, a commitment to research and the belief that academic exchange can build lasting bridges between societies.",
+    searchTitle: "Explore academic research",
+    searchBody: "Search publications indexed by OpenAlex, with Crossref as a supporting source.",
+    searchPlaceholder: "Try “Japanese foreign policy” or “Georgia Japan relations”",
+    search: "Search research",
+    searching: "Searching…",
+    searchingSource: "Searching academic indexes",
+    source: "Indexed by OpenAlex / Crossref",
+    noResults: "No publications found. Try a broader search term.",
+    searchError: "We couldn’t complete the search. Please try again.",
+    minQuery: "Enter at least two characters.",
+    summarize: "Generate AI overview",
+    summarizing: "Preparing overview…",
+    summaryTitle: "AI research overview",
+    readSource: "View publication",
+    aboutKicker: "Our purpose",
+    studentsKicker: "A place to begin",
+    contactKicker: "Start a conversation",
+    contactBody: "Interested in research, academic cooperation or student opportunities? We welcome thoughtful enquiries and ideas.",
+    email: "Email the association",
+    emailLabel: "Email",
+    facebookLabel: "Follow us on Facebook",
+    phoneLabel: "Phone",
+    comingSoon: "More information will be shared soon.",
+    footer: "Research • Education • Cultural exchange",
+    scroll: "Scroll to explore",
+  },
+  ka: {
+    eyebrow: "დამოუკიდებელი აკადემიური ინიციატივა",
+    explore: "გაიცანით ასოციაცია",
+    discover: "კვლევების გაცნობა",
+    intro: "იდეების, მეცნიერებისა და კულტურათაშორისი ურთიერთგაგების სივრცე.",
+    focus: "კვლევა საზღვრებს გარეშე",
+    focusBody: "იაპონიისა და საქართველოს შესახებ განსხვავებული ხედვების დაკავშირება სიღრმისეული კვლევის, ცოდნის გაზიარებისა და აკადემიური გაცვლის გზით.",
+    research: "კვლევა და პუბლიკაციები",
+    researchBody: "მოძებნეთ სამეცნიერო ნაშრომები სანდო აკადემიურ ბაზებში და გაეცანით თანამედროვე კვლევების ძირითად მიმართულებებს.",
+    exchange: "აკადემიური გაცვლა",
+    exchangeBody: "საქართველოსა და იაპონიის მკვლევრებს, პედაგოგებსა და ინსტიტუტებს შორის დიალოგისა და თანამშრომლობის ხელშეწყობა.",
+    next: "მომავალი თაობა",
+    nextBody: "სტუდენტებისა და ახალგაზრდა მკვლევრების მხარდაჭერა მათი ინტერესების, კვლევითი უნარებისა და საერთაშორისო ხედვის განვითარებაში.",
+    discoverTitle: "ცოდნა კავშირებს ქმნის.",
+    discoverBody: "ჩვენ გვაერთიანებს იაპონიისადმი ინტერესი, კვლევისადმი ერთგულება და რწმენა, რომ აკადემიური გაცვლა საზოგადოებებს შორის მტკიცე კავშირებს ქმნის.",
+    searchTitle: "მოძებნეთ სამეცნიერო კვლევები",
+    searchBody: "მოძებნეთ OpenAlex-ში ინდექსირებული პუბლიკაციები. დამატებით წყაროდ გამოიყენება Crossref.",
+    searchPlaceholder: "მაგალითად, იაპონიის საგარეო პოლიტიკა",
+    search: "სამეცნიერო ნაშრომების ძიება",
+    searching: "მიმდინარეობს ძიება…",
+    searchingSource: "აკადემიურ ბაზებში ძიება",
+    source: "OpenAlex / Crossref",
+    noResults: "პუბლიკაციები ვერ მოიძებნა. სცადეთ უფრო ზოგადი საძიებო სიტყვა.",
+    searchError: "ძიება ვერ შესრულდა. გთხოვთ, სცადოთ ხელახლა.",
+    minQuery: "შეიყვანეთ მინიმუმ ორი სიმბოლო.",
+    summarize: "AI მიმოხილვის შექმნა",
+    summarizing: "მიმოხილვა მზადდება…",
+    summaryTitle: "კვლევის AI-მიმოხილვა",
+    readSource: "პუბლიკაციის ნახვა",
+    aboutKicker: "ჩვენი მიზანი",
+    studentsKicker: "პირველი ნაბიჯი",
+    contactKicker: "დავიწყოთ საუბარი",
+    contactBody: "გაინტერესებთ კვლევა, აკადემიური თანამშრომლობა ან სტუდენტებისთვის განკუთვნილი შესაძლებლობები? სიამოვნებით გავეცნობით თქვენს შეკითხვებსა და იდეებს.",
+    email: "მოგვწერეთ",
+    emailLabel: "ელფოსტა",
+    facebookLabel: "Facebook-ზე გვიპოვეთ",
+    phoneLabel: "ტელეფონი",
+    comingSoon: "დამატებითი ინფორმაცია მალე გამოქვეყნდება.",
+    footer: "კვლევა • განათლება • კულტურული გაცვლა",
+    scroll: "დაათვალიერეთ საიტი",
+  },
+  ja: {
+    eyebrow: "独立した学術イニシアチブ",
+    explore: "協会について",
+    discover: "研究を探す",
+    intro: "知識、学術研究、文化理解をつなぐ場。",
+    focus: "国境を越える研究",
+    focusBody: "厳密な研究、知識の共有、学術交流を通じて、日本とジョージアへの多様な視点をつなぎます。",
+    research: "研究・出版物",
+    researchBody: "信頼できる学術データベースから研究論文を検索し、現代の研究動向を探ります。",
+    exchange: "学術交流",
+    exchangeBody: "ジョージアと日本の研究者、教育者、機関の間の対話と協力を促進します。",
+    next: "次世代の研究者",
+    nextBody: "学生や若手研究者の関心、研究スキル、国際的な視野の発展を支援します。",
+    discoverTitle: "知識が人々をつなぐ。",
+    discoverBody: "日本への関心、研究への献身、そして学術交流が社会の間に永続的な架け橋を築くという信念を共有しています。",
+    searchTitle: "学術研究を探す",
+    searchBody: "OpenAlexに収録された出版物を検索します。Crossrefも補助的な情報源として利用します。",
+    searchPlaceholder: "例：日本の外交政策",
+    search: "研究を検索",
+    searching: "検索中…",
+    searchingSource: "学術データベースを検索中",
+    source: "OpenAlex / Crossref",
+    noResults: "出版物が見つかりません。検索語を広げてお試しください。",
+    searchError: "検索を完了できませんでした。もう一度お試しください。",
+    minQuery: "2文字以上を入力してください。",
+    summarize: "AI概要を作成",
+    summarizing: "概要を作成中…",
+    summaryTitle: "AI研究概要",
+    readSource: "出版物を見る",
+    aboutKicker: "私たちの目的",
+    studentsKicker: "ここから始めましょう",
+    contactKicker: "お問い合わせ",
+    contactBody: "研究、学術協力、学生向けの機会にご関心がありますか。ご質問やアイデアをお待ちしています。",
+    email: "協会にメールする",
+    emailLabel: "メール",
+    facebookLabel: "Facebookをフォロー",
+    phoneLabel: "電話",
+    comingSoon: "詳細は近日公開予定です。",
+    footer: "研究 • 教育 • 文化交流",
+    scroll: "詳しく見る",
+  },
+} as const;
+
+const sectionIds: Section[] = ["home", "articles", "about", "students", "contact"];
 
 export default function Page() {
   const [lang, setLang] = useState<Lang>("en");
+  const [currentYear, setCurrentYear] = useState("2026");
   const [section, setSection] = useState<Section>("home");
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<PaperItem[]>([]);
   const [loadingSearch, setLoadingSearch] = useState(false);
   const [searchError, setSearchError] = useState<string | null>(null);
   const [hasSearched, setHasSearched] = useState(false);
-
   const [summary, setSummary] = useState<string | null>(null);
   const [loadingSummary, setLoadingSummary] = useState(false);
   const [summaryError, setSummaryError] = useState<string | null>(null);
 
   const t = translations[lang];
+  const c = copy[lang];
 
-  const navItems: { id: Section; label: string }[] = [
-    { id: "home", label: t.nav.home },
-    { id: "articles", label: t.nav.articles },
-    { id: "about", label: t.nav.about },
-    { id: "students", label: t.nav.students },
-    { id: "contact", label: t.nav.contact },
-  ];
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
 
-  const handleSearch = async (e: React.FormEvent) => {
-    e.preventDefault();
+  useEffect(() => {
+    setCurrentYear(String(new Date().getFullYear()));
+  }, []);
+
+  const navigate = (id: Section) => {
+    setSection(id);
+    if (id === "articles") {
+      window.setTimeout(() => document.getElementById("research-search")?.scrollIntoView({ behavior: "smooth", block: "start" }), 0);
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
+  const handleSearch = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
     const trimmed = query.trim();
     setSearchError(null);
     setSummary(null);
     setSummaryError(null);
     setHasSearched(true);
 
-    if (!trimmed || trimmed.length < 2) {
-      setSearchError("ჩაწერეთ მინიმუმ 2 სიმბოლო.");
+    if (trimmed.length < 2) {
+      setSearchError(c.minQuery);
       setResults([]);
       return;
     }
 
     setLoadingSearch(true);
     try {
-      const res = await fetch(`/api/search?q=${encodeURIComponent(trimmed)}`);
-      const data = await res.json();
-
-      if (!res.ok) {
-        setSearchError(data.error || "შეცდომა ძიებისას");
-        setResults([]);
-        return;
-      }
-
+      const response = await fetch(`/api/search?q=${encodeURIComponent(trimmed)}`);
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || c.searchError);
       setResults(Array.isArray(data.results) ? data.results : []);
-    } catch {
-      setSearchError("კავშირის შეცდომა.");
+    } catch (error) {
+      setSearchError(error instanceof Error ? error.message : c.searchError);
       setResults([]);
     } finally {
       setLoadingSearch(false);
     }
   };
 
-  const handleSummarize = async () => {
-    if (results.length === 0) return;
+  const handleSummarize = async (item: PaperItem) => {
     setSummaryError(null);
+    setSummary(null);
     setLoadingSummary(true);
-
-    const formattedText = results
-      .slice(0, 10)
-      .map(
-        (item, idx) =>
-          `${idx + 1}. ${item.title} (${item.authors}, ${item.year})`
-      )
-      .join("\n");
-
     try {
-      const res = await fetch("/api/summarize", {
+      const response = await fetch("/api/summarize", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          title: query.trim(),
-          text: formattedText,
-          lang,
+          title: item.title,
+          authors: item.authors,
+          year: item.year,
+          abstract: item.abstract,
+          language: lang,
         }),
       });
-      const data = await res.json();
-
-      if (!res.ok) {
-        setSummaryError(data.error || "AI შეჯამების შეცდომა.");
-        return;
-      }
-
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || c.searchError);
       setSummary(data.summary || "");
-    } catch {
-      setSummaryError("AI სერვერთან დაკავშირების შეცდომა.");
+    } catch (error) {
+      setSummaryError(error instanceof Error ? error.message : c.searchError);
     } finally {
       setLoadingSummary(false);
     }
   };
 
   return (
-    <div className="min-h-screen bg-white text-gray-900">
-      <header className="border-b border-gray-200">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-4">
-          <span className="text-lg font-semibold">
-            {ASSOCIATION_NAME[lang]}
-          </span>
-          <div className="flex gap-1">
-            {LANGS.map((l) => (
-              <button
-                key={l.code}
-                type="button"
-                onClick={() => setLang(l.code)}
-                className={`rounded px-2.5 py-1 text-sm ${
-                  lang === l.code
-                    ? "bg-black text-white"
-                    : "border border-gray-300 text-gray-700 hover:bg-gray-100"
-                }`}
-              >
-                {l.label}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <nav className="mx-auto flex max-w-5xl flex-wrap gap-6 px-6 py-2.5 text-sm">
-          {navItems.map((item) => (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => setSection(item.id)}
-              className={`pb-1 ${
-                section === item.id
-                  ? "border-b-2 border-black font-semibold text-black"
-                  : "text-gray-600 hover:text-black"
-              }`}
-            >
-              {item.label}
+    <div className="site-shell">
+      <header className="site-header">
+        <a className="brand" href="#" onClick={(event) => { event.preventDefault(); navigate("home"); }}>
+          <img className="brand-logo" src="/images/association-logo.jpg" alt="საქართველოსა და იაპონიის კვლევითი ასოციაციის ლოგო" />
+          <span className="brand-name">{ASSOCIATION_NAME[lang]}<small>GEORGIA <b>×</b> JAPAN</small></span>
+        </a>
+        <nav className="main-nav" aria-label="Main navigation">
+          {sectionIds.map((id) => (
+            <button key={id} type="button" onClick={() => navigate(id)} className={section === id ? "nav-link active" : "nav-link"}>
+              {t.nav[id]}
             </button>
           ))}
         </nav>
+        <div className="language-switch" aria-label="Choose language">
+          {LANGS.map((item) => (
+            <button key={item.code} type="button" onClick={() => setLang(item.code)} className={lang === item.code ? "language active" : "language"} aria-pressed={lang === item.code}>
+              {item.label}
+            </button>
+          ))}
+        </div>
       </header>
 
-      <main className="mx-auto max-w-5xl px-6 py-10">
+      <main>
         {section === "home" && (
-          <section>
-            <h1 className="mb-4 text-3xl font-bold">{t.hero.title}</h1>
-            <p className="max-w-3xl text-gray-700">{t.hero.mission}</p>
-          </section>
+          <>
+            <section className="hero">
+              <div className="hero-copy">
+                <div className="eyebrow"><span className="eyebrow-line" />{c.eyebrow}</div>
+                <h1>{t.hero.title}<span className="hero-period">.</span></h1>
+                <p className="hero-lead">{c.intro}</p>
+                <p className="hero-description">{t.hero.mission}</p>
+                <div className="hero-actions">
+                  <button className="button button-dark" onClick={() => navigate("about")}>{c.explore}<span>↗</span></button>
+                  <button className="button button-quiet" onClick={() => navigate("articles")}>{c.discover}<span>→</span></button>
+                </div>
+                <div className="hero-footnote"><span className="red-dot" />{c.scroll}</div>
+              </div>
+              <div className="hero-bottom"><span>TBILISI</span><span className="bottom-rule" /><span>TOKYO</span><span className="bottom-note">ACADEMIC · CULTURAL · INTERNATIONAL</span></div>
+            </section>
+
+            <section className="intro-section section-wrap">
+              <div className="section-index">01 <span>—</span> {c.focus}</div>
+              <div className="intro-content">
+                <h2>{c.discoverTitle}</h2>
+                <p>{c.discoverBody}</p>
+              </div>
+            </section>
+
+            <section className="feature-grid section-wrap">
+              <article className="feature-card feature-card-dark">
+                <span className="feature-number">01</span><span className="feature-symbol">⌕</span>
+                <h3>{c.research}</h3><p>{c.researchBody}</p>
+                <button onClick={() => navigate("articles")} aria-label={c.discover}>{c.discover} <span>↗</span></button>
+              </article>
+              <article className="feature-card">
+                <span className="feature-number">02</span><span className="feature-symbol">↔</span>
+                <h3>{c.exchange}</h3><p>{c.exchangeBody}</p>
+                <button onClick={() => navigate("about")} aria-label={c.explore}>{c.explore} <span>↗</span></button>
+              </article>
+              <article className="feature-card feature-card-red">
+                <span className="feature-number">03</span><span className="feature-symbol">✳</span>
+                <h3>{c.next}</h3><p>{c.nextBody}</p>
+                <button onClick={() => navigate("students")} aria-label={t.nav.students}>{t.nav.students} <span>↗</span></button>
+              </article>
+            </section>
+          </>
         )}
 
         {section === "articles" && (
-          <section>
-            <h1 className="mb-4 text-3xl font-bold">{t.articles.title}</h1>
-            <p className="mb-4 text-gray-600">{t.articles.empty}</p>
-
-            <form onSubmit={handleSearch} className="mb-4 flex gap-2">
-              <input
-                name="q"
-                type="text"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="მაგ: Japan economy"
-                className="flex-1 rounded border border-gray-300 px-3 py-2 text-sm"
-              />
-              <button
-                type="submit"
-                disabled={loadingSearch}
-                className="rounded bg-black px-4 py-2 text-sm text-white disabled:opacity-50"
-              >
-                {loadingSearch ? "იძებნება..." : "ძიება"}
-              </button>
-            </form>
-
-            {loadingSearch && (
-              <p className="text-sm text-gray-500">იძებნება OpenAlex-ში...</p>
-            )}
-
-            {searchError && (
-              <p className="text-sm text-red-600">{searchError}</p>
-            )}
-
-            {!loadingSearch && !searchError && hasSearched && results.length === 0 && (
-              <p className="text-sm text-gray-500">სტატიები ვერ მოიძებნა.</p>
-            )}
-
+          <section id="research-search" className="inner-page section-wrap">
+            <div className="page-kicker">02 / RESEARCH LIBRARY</div>
+            <h1>{t.articles.title}<span className="hero-period">.</span></h1>
+            <p className="page-intro">{c.searchBody}</p>
+            <div className="search-panel">
+              <div className="search-panel-heading"><div><span className="mini-label">{c.research}</span><h2>{c.searchTitle}</h2></div><span className="source-pill">{c.source}</span></div>
+              <form onSubmit={handleSearch} className="search-form">
+                <label className="sr-only" htmlFor="research-query">{c.searchTitle}</label>
+                <input id="research-query" name="q" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={c.searchPlaceholder} />
+                <button type="submit" className="button button-dark" disabled={loadingSearch}>{loadingSearch ? c.searching : c.search}<span>↗</span></button>
+              </form>
+              {loadingSearch && <div className="status-message"><span className="loader" />{c.searchingSource}</div>}
+              {searchError && <div className="status-message error" role="alert">{searchError}</div>}
+              {!loadingSearch && !searchError && hasSearched && results.length === 0 && <div className="status-message">{c.noResults}</div>}
+            </div>
             {results.length > 0 && (
-              <div className="mt-4 space-y-4">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-xs text-gray-500">
-                    წყარო: OpenAlex
-                  </span>
-                  <button
-                    type="button"
-                    onClick={handleSummarize}
-                    disabled={loadingSummary}
-                    className="rounded border border-black px-3 py-1.5 text-xs font-medium text-black hover:bg-gray-100 disabled:opacity-50"
-                  >
-                    {loadingSummary
-                      ? "მზადდება AI შეჯამება..."
-                      : "AI შეჯამება (Gemini)"}
-                  </button>
-                </div>
-
-                {summaryError && (
-                  <div className="rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-700">
-                    {summaryError}
-                  </div>
-                )}
-
-                {summary && (
-                  <div className="rounded-lg border border-gray-300 bg-gray-50 p-4">
-                    <div className="mb-1 text-xs font-semibold text-gray-700">
-                      AI შეჯამება • წყარო: OpenAlex + Gemini API
-                    </div>
-                    <p className="text-sm leading-relaxed text-gray-800">
-                      {summary}
-                    </p>
-                  </div>
-                )}
-
-                <div className="space-y-2">
-                  {results.map((item, idx) => (
-                    <div
-                      key={item.id || `${item.title}-${idx}`}
-                      className="rounded-lg border border-gray-200 p-3"
-                    >
-                      <div className="font-semibold">{item.title}</div>
-                      <div className="text-xs text-gray-600">
-                        {item.authors} • {item.year}
-                      </div>
-                      {item.link && (
-                        <a
-                          href={item.link}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="mt-1 inline-block text-xs underline"
-                        >
-                          წყარო →
-                        </a>
-                      )}
-                    </div>
-                  ))}
-                </div>
+              <div className="results-section">
+                <div className="results-heading"><span>{results.length} {lang === "ja" ? "件の出版物" : lang === "ka" ? "მოძიებული პუბლიკაცია" : "PUBLICATIONS FOUND"}</span><span>OPEN ACADEMIC INDEXES</span></div>
+                {results.map((item, index) => (
+                  <article className="result-card" key={item.id || `${item.title}-${index}`}>
+                    <span className="result-index">{String(index + 1).padStart(2, "0")}</span>
+                    <div className="result-main"><h3>{item.title}</h3><p>{item.authors || "—"} <span>·</span> {item.year || "—"}</p></div>
+                    {item.url && <a className="result-link" href={item.url} target="_blank" rel="noopener noreferrer">{c.readSource} ↗</a>}
+                    <button className="summary-button" type="button" onClick={() => handleSummarize(item)} disabled={loadingSummary}>{loadingSummary ? "…" : "AI"}</button>
+                  </article>
+                ))}
+                {summaryError && <div className="status-message error" role="alert">{summaryError}</div>}
+                {summary && <div className="summary-panel"><span className="mini-label">{c.summaryTitle}</span><p>{summary}</p></div>}
+                <p className="results-note">{c.summarize}: select the AI control beside a publication.</p>
               </div>
             )}
           </section>
         )}
 
         {section === "about" && (
-          <section>
-            <h1 className="mb-4 text-3xl font-bold">{t.about.title}</h1>
-            <p className="max-w-3xl text-gray-700">{t.about.body}</p>
+          <section className="inner-page section-wrap">
+            <div className="page-kicker">03 / {c.aboutKicker}</div><h1>{t.about.title}<span className="hero-period">.</span></h1>
+            <div className="editorial-layout"><p className="editorial-lead">{c.discoverTitle}</p><div><p className="editorial-body">{t.about.body}</p><p className="editorial-body muted">{t.hero.mission}</p></div></div>
+            <div className="quote-band"><span>GJRA</span><p>{c.discoverBody}</p><i>GEORGIA × JAPAN</i></div>
           </section>
         )}
 
         {section === "students" && (
-          <section>
-            <h1 className="mb-4 text-3xl font-bold">{t.students.title}</h1>
-            <p className="max-w-3xl text-gray-700">{t.students.body}</p>
+          <section className="inner-page section-wrap">
+            <div className="page-kicker">04 / {c.studentsKicker}</div><h1>{t.students.title}<span className="hero-period">.</span></h1>
+            <div className="student-feature"><div className="student-mark">学</div><div><span className="mini-label">{c.studentsKicker}</span><p className="editorial-lead">{t.students.body}</p><p className="editorial-body muted">{c.nextBody}</p></div></div>
+            <div className="student-note"><span>01 —</span><p>{c.comingSoon}</p></div>
           </section>
         )}
 
         {section === "contact" && (
-          <section>
-            <h1 className="mb-4 text-3xl font-bold">{t.contact.title}</h1>
-            <p className="text-gray-600">{t.contact.empty}</p>
+          <section className="inner-page section-wrap">
+            <div className="page-kicker">05 / CONTACT</div><h1>{t.contact.title}<span className="hero-period">.</span></h1>
+            <div className="contact-panel">
+              <span className="mini-label">{c.contactKicker}</span>
+              <p className="editorial-lead">{c.contactBody}</p>
+              <div className="contact-links">
+                <a className="contact-link" href="mailto:contact.gjajs@gmail.com">
+                  <span className="contact-link-icon" aria-hidden="true">✉</span>
+                  <span><small>{c.emailLabel}</small><strong>contact.gjajs@gmail.com</strong></span>
+                  <span className="contact-link-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a className="contact-link" href="tel:+995551155720">
+                  <span className="contact-link-icon" aria-hidden="true">☎</span>
+                  <span><small>{c.phoneLabel}</small><strong>+995 551 15 57 20</strong></span>
+                  <span className="contact-link-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a className="contact-link" href="https://www.facebook.com/share/19vsWXkofA/" target="_blank" rel="noopener noreferrer">
+                  <span className="contact-link-icon" aria-hidden="true">f</span>
+                  <span><small>{c.facebookLabel}</small><strong>Facebook</strong></span>
+                  <span className="contact-link-arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
           </section>
         )}
       </main>
+
+      <footer className="site-footer"><a className="footer-brand" href="#" onClick={(event) => { event.preventDefault(); navigate("home"); }}><img src="/images/association-logo.jpg" alt="" />{ASSOCIATION_NAME[lang]}</a><span>{c.footer}</span><span>© {currentYear} GJRA</span></footer>
     </div>
   );
 }
