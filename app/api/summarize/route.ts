@@ -24,104 +24,58 @@ export async function POST(req: NextRequest) {
     }
 
     const body = await req.json();
-    const text = typeof body?.text === "string" ? body.text.trim() : "";
-    const title = typeof body?.title === "string" ? body.title.trim() : "";
-    const lang =
-      body?.lang === "ka" || body?.lang === "ja" ? body.lang : "en";
+    const { title, authors, year, abstract, language } = body;
 
-    if (!text && !title) {
+    if (!title && !abstract) {
       return NextResponse.json(
-        { error: "No content provided to summarize" },
+        { error: "Article title or abstract is required" },
         { status: 400 }
       );
     }
 
-    const languageInstruction =
-      lang === "ka"
-        ? "Write the summary in natural, clear Georgian."
-        : lang === "ja"
-        ? "Write the summary in natural, clear Japanese."
-        : "Write the summary in natural, clear English.";
+    const targetLang =
+      language === "ka" ? "Georgian" : language === "ja" ? "Japanese" : "English";
 
-    const prompt = [
-      "Summarize the following research/article item concisely for the Georgia–Japan Research Association portal.",
-      languageInstruction,
-      "Keep it to 3-5 clear bullet points or a short, structured summary.",
-      title ? `Title: ${title}` : "",
-      `Content:\n${text}`,
-    ]
-      .filter(Boolean)
-      .join("\n\n");
-
-    let summary = "";
-    let lastError = "Gemini API request failed while generating summary";
-    let lastStatus = 502;
+    const prompt = `Summarize this academic article in ${targetLang} in 3-4 concise bullet points (focus on main objective, methodology, and key findings):\n\nTitle: ${title}\nAuthors: ${authors || "Unknown"}\nYear: ${year || "N/A"}\nAbstract: ${abstract || "No abstract provided."}`;
 
     for (const model of MODELS) {
       const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-          model
-        )}:generateContent?key=${encodeURIComponent(apiKey)}`,
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`,
         {
           method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
+          headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
-            contents: [
-              {
-                parts: [{ text: prompt }],
-              },
-            ],
+            contents: [{ parts: [{ text: prompt }] }],
           }),
         }
       );
 
-      const data = await response.json();
-
-      if (!response.ok) {
-        const errMsg =
-          data?.error?.message ||
-          "Gemini API request failed while generating summary";
-        lastError = errMsg;
-        lastStatus = response.status;
-
-        if (isTemporaryOverload(response.status, errMsg)) {
-          continue;
-        }
-
-        return NextResponse.json({ error: errMsg }, { status: response.status });
+      if (response.ok) {
+        const data = await response.json();
+        const summary =
+          data.candidates?.[0]?.content?.parts?.[0]?.text ||
+          "Could not generate summary.";
+        return NextResponse.json({ summary });
       }
 
-      const candidateText =
-        data?.candidates?.[0]?.content?.parts
-          ?.map((part: { text?: string }) => part?.text || "")
-          .join("")
-          .trim() || "";
-
-      if (candidateText) {
-        summary = candidateText;
-        break;
+      const errData = await response.json().catch(() => ({}));
+      const errMsg = errData?.error?.message || response.statusText;
+      if (!isTemporaryOverload(response.status, errMsg)) {
+        return NextResponse.json(
+          { error: errMsg || "Gemini API error" },
+          { status: response.status }
+        );
       }
-
-      lastError = "Empty summary returned by Gemini";
-      lastStatus = 502;
     }
 
-    if (!summary) {
-      return NextResponse.json({ error: lastError }, { status: lastStatus });
-    }
-
-    const cleanSummary = summary
-      .replace(/\*\*/g, "")
-      .replace(/^\s*\*\s+/gm, "• ")
-      .replace(/\s+\*\s+/g, "\n• ");
-
-    return NextResponse.json({ summary: cleanSummary });
-  } catch (error) {
-    console.error("Summarize route error:", error);
     return NextResponse.json(
-      { error: "Unexpected error while summarizing content" },
+      { error: "Gemini service is temporarily overloaded. Please try again." },
+      { status: 503 }
+    );
+  } catch (error) {
+    console.error("Summarize error:", error);
+    return NextResponse.json(
+      { error: "Failed to summarize article" },
       { status: 500 }
     );
   }
