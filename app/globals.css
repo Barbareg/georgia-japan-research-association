@@ -148,6 +148,14 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .student-note p { color: var(--muted); font-size: 12px; }
 .contact-panel { max-width: 760px; margin-top: 55px; padding: 42px; background: #eeefeb; border-top: 2px solid var(--red); }
 .contact-panel .editorial-lead { margin: 17px 0; }
+.contact-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
+.contact-link { min-width: 0; display: flex; align-items: center; gap: 13px; padding: 17px; border: 1px solid #d9ddd7; color: var(--ink); text-decoration: none; transition: border-color .2s ease, background .2s ease, transform .2s ease; }
+.contact-link:hover { border-color: var(--red); background: #f5f5f1; transform: translateY(-2px); }
+.contact-link-icon { width: 35px; height: 35px; flex: 0 0 35px; display: grid; place-items: center; background: var(--navy); color: white; font-family: Arial, sans-serif; font-size: 17px; }
+.contact-link > span:nth-child(2) { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.contact-link small { color: var(--muted); font-size: 8px; letter-spacing: 1px; text-transform: uppercase; }
+.contact-link strong { overflow-wrap: anywhere; font-size: 11px; font-weight: 600; }
+.contact-link-arrow { margin-left: auto; color: var(--red); font-size: 17px; }
 .site-footer { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px clamp(22px, 6vw, 100px); border-top: 1px solid var(--line); color: #7d888a; font-size: 9px; letter-spacing: .7px; }
 .footer-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: Georgia, serif; font-size: 12px; }
 .footer-brand img { width: 38px; height: 38px; object-fit: contain; }
@@ -195,6 +203,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
   .student-feature { grid-template-columns: 1fr; gap: 25px; padding: 25px; margin: 38px 0; }
   .student-mark { width: 100px; height: 100px; font-size: 48px; }
   .contact-panel { padding: 25px; margin-top: 35px; }
+  .contact-links { grid-template-columns: 1fr; }
   .site-footer { flex-wrap: wrap; justify-content: flex-start; padding: 23px 22px; }
   .site-footer span:nth-of-type(1) { width: 100%; order: 3; }
 }
