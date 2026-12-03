@@ -34,3 +34,13 @@ https://georgia-japan-research-association.vercel.app
  ## ვებსაიტის მთავარი გვერდი
 
 ![Georgia-Japan Research Association](homepage-preview.png)
+
+
+## User accounts and AI assistant
+
+- **Authentication:** Supabase Auth provides email/password registration, login, email confirmation and logout. The Supabase JavaScript SDK manages the authenticated session and token refresh. Passwords are sent to Supabase Auth over HTTPS; this application does not store raw passwords or implement its own token format.
+- **Required public configuration:** `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`. Add these in Vercel Project Settings → Environment Variables. These values identify the Supabase project; never put a Supabase service-role key in browser code.
+- **AI assistant:** the floating assistant sends conversation messages to the server-side `/api/assistant` endpoint. The endpoint uses `GEMINI_API_KEY`, which must remain server-side and be configured in Vercel Environment Variables.
+- **Google Forms:** the embedded Google Forms survey has been removed from the site. The Research section now directs visitors to the academic publications search.
+- **Local setup:** copy `.env.example` to `.env.local` and fill in the values from your Supabase and Google AI Studio projects.
+- **Note:** account registration becomes active only after the Supabase project and the two public environment variables are configured. Set the deployed site URL in Supabase Auth → URL Configuration and enable email confirmation as desired.
