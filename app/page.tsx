@@ -2,6 +2,7 @@
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
+import AccountAssistant from "@/components/AccountAssistant";
 import {
   LANGS,
   ASSOCIATION_NAME,
@@ -65,11 +66,11 @@ const copy = {
     comingSoon: "More information will be shared soon.",
     footer: "Research • Education • Cultural exchange",
     scroll: "Scroll to explore",
-    researchPageNav: "Research & Survey",
-    surveyTitle: "Research and Survey",
-    surveyBody: "We invite you to participate in our research survey. Your responses will contribute to a better understanding of Georgia–Japan relations.",
-    surveyLabel: "Research survey",
-    surveyNote: "Your participation is valuable. Thank you for sharing your views.",
+    researchPageNav: "Research",
+    researchSectionTitle: "Research resources",
+    researchSectionBody: "Explore academic publications and discover reliable sources about Japan, Georgia and international cooperation.",
+    researchSectionLabel: "Academic library",
+    
   },
   ka: {
     eyebrow: "დამოუკიდებელი აკადემიური ინიციატივა",
@@ -109,11 +110,11 @@ const copy = {
     comingSoon: "დამატებითი ინფორმაცია მალე გამოქვეყნდება.",
     footer: "კვლევა • განათლება • კულტურული გაცვლა",
     scroll: "დაათვალიერეთ საიტი",
-    researchPageNav: "კვლევა და გამოკითხვა",
-    surveyTitle: "კვლევა და გამოკითხვა",
-    surveyBody: "გიწვევთ მონაწილეობა მიიღოთ ჩვენს კვლევით გამოკითხვაში. თქვენი პასუხები ხელს შეუწყობს საქართველოსა და იაპონიას შორის ურთიერთობების უკეთ შესწავლას.",
-    surveyLabel: "კვლევითი გამოკითხვა",
-    surveyNote: "თქვენი მონაწილეობა ჩვენთვის მნიშვნელოვანია. გმადლობთ მოსაზრებების გაზიარებისთვის.",
+    researchPageNav: "კვლევა",
+    researchSectionTitle: "კვლევითი რესურსები",
+    researchSectionBody: "აღმოაჩინეთ სამეცნიერო პუბლიკაციები და სანდო წყაროები იაპონიის, საქართველოსა და საერთაშორისო თანამშრომლობის შესახებ.",
+    researchSectionLabel: "სამეცნიერო ბიბლიოთეკა",
+    
   },
   ja: {
     eyebrow: "独立した学術イニシアチブ",
@@ -153,11 +154,11 @@ const copy = {
     comingSoon: "詳細は近日公開予定です。",
     footer: "研究 • 教育 • 文化交流",
     scroll: "詳しく見る",
-    researchPageNav: "研究・アンケート",
-    surveyTitle: "研究とアンケート",
-    surveyBody: "研究アンケートへのご参加をお待ちしています。皆様の回答は、ジョージアと日本の関係をより深く理解するために役立ちます。",
-    surveyLabel: "研究アンケート",
-    surveyNote: "皆様のご参加に感謝いたします。",
+    researchPageNav: "研究",
+    researchSectionTitle: "研究資料",
+    researchSectionBody: "日本、ジョージア、国際協力に関する学術論文や信頼できる資料をご覧ください。",
+    researchSectionLabel: "学術ライブラリー",
+    
   },
 } as const;
 
@@ -355,6 +356,8 @@ export default function Page() {
             </button>
           ))}
         </div>
+
+        <AccountAssistant lang={lang} />
       </header>
 
       <main>
@@ -634,61 +637,23 @@ export default function Page() {
             className="inner-page section-wrap"
           >
             <div className="page-kicker">
-              03 / RESEARCH & SURVEY
+              03 / RESEARCH & PUBLICATIONS
             </div>
-
             <h1>
-              {c.surveyTitle}
+              {c.researchSectionTitle}
               <span className="hero-period">.</span>
             </h1>
-
-            <p className="page-intro">
-              {c.surveyBody}
-            </p>
-
-            <div className="search-panel">
-              <div className="search-panel-heading">
-                <div>
-                  <span className="mini-label">
-                    {c.surveyLabel}
-                  </span>
-                  <h2>{c.surveyTitle}</h2>
-                </div>
-                <span className="source-pill">
-                  GOOGLE FORMS
-                </span>
+            <p className="page-intro">{c.researchSectionBody}</p>
+            <div className="research-highlight">
+              <span className="research-highlight-mark">研究</span>
+              <div>
+                <span className="mini-label">{c.researchSectionLabel}</span>
+                <h2>{c.searchTitle}</h2>
+                <p>{c.searchBody}</p>
+                <button className="button button-dark" onClick={() => navigate("articles")}>
+                  {c.discover} <span>↗</span>
+                </button>
               </div>
-
-              <div
-                style={{
-                  width: "100%",
-                  minHeight: "700px",
-                  overflow: "hidden",
-                  borderRadius: "8px",
-                  background: "#ffffff",
-                }}
-              >
-                <iframe
-                  src="https://docs.google.com/forms/d/e/1FAIpQLSegcOm2zzESFHEiYsntkFIQQAi0FUT6VYg5fBTMcPalNhyn8A/viewform?embedded=true"
-                  title={c.surveyTitle}
-                  width="100%"
-                  height="700"
-                  frameBorder="0"
-                  marginHeight={0}
-                  marginWidth={0}
-                  style={{
-                    border: 0,
-                    display: "block",
-                    background: "#ffffff",
-                  }}
-                >
-                  Loading…
-                </iframe>
-              </div>
-
-              <p className="results-note">
-                {c.surveyNote}
-              </p>
             </div>
           </section>
         )}
