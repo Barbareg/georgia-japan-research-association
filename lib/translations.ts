@@ -35,7 +35,7 @@ export const translations: Record<Lang, Dict> = {
     nav: {
       home: "Home",
       articles: "Articles",
-      research: "Research & Survey",
+      research: "Research",
       about: "About",
       students: "For Students",
       contact: "Contact",
@@ -50,9 +50,9 @@ export const translations: Record<Lang, Dict> = {
       empty: "Articles will be published here soon.",
     },
     research: {
-      title: "Research & Survey",
-      body: "Help us understand how people find academic and research sources. Your responses will support our research initiative.",
-      button: "Open the survey",
+      title: "Research resources",
+      body: "Explore academic publications and reliable sources about Japan and Georgia.",
+      button: "Explore publications",
     },
     about: {
       title: "About the Association",
@@ -72,7 +72,7 @@ export const translations: Record<Lang, Dict> = {
     nav: {
       home: "მთავარი",
       articles: "სტატიები",
-      research: "კვლევა და გამოკითხვა",
+      research: "კვლევა",
       about: "ჩვენ შესახებ",
       students: "სტუდენტებისთვის",
       contact: "კონტაქტი",
@@ -87,9 +87,9 @@ export const translations: Record<Lang, Dict> = {
       empty: "სტატიები მალე გამოქვეყნდება.",
     },
     research: {
-      title: "კვლევა და გამოკითხვა",
-      body: "დაგვეხმარეთ გავიგოთ, როგორ ეძებენ ადამიანები აკადემიურ და კვლევით წყაროებს. თქვენი პასუხები ხელს შეუწყობს ჩვენს კვლევით ინიციატივას.",
-      button: "გამოკითხვის გახსნა",
+      title: "კვლევითი რესურსები",
+      body: "აღმოაჩინეთ სამეცნიერო პუბლიკაციები და სანდო წყაროები იაპონიისა და საქართველოს შესახებ.",
+      button: "პუბლიკაციების ნახვა",
     },
     about: {
       title: "ასოციაციის შესახებ",
@@ -109,7 +109,7 @@ export const translations: Record<Lang, Dict> = {
     nav: {
       home: "ホーム",
       articles: "論文",
-      research: "研究・アンケート",
+      research: "研究",
       about: "協会について",
       students: "学生・若手研究者の方へ",
       contact: "お問い合わせ",
@@ -124,9 +124,9 @@ export const translations: Record<Lang, Dict> = {
       empty: "論文は近日中に公開されます。",
     },
     research: {
-      title: "研究・アンケート",
-      body: "学術資料や研究資料の探し方について、ぜひご意見をお聞かせください。皆さまの回答は本研究活動に役立ちます。",
-      button: "アンケートを開く",
+      title: "研究資料",
+      body: "日本とジョージアに関する学術論文や信頼できる資料をご覧ください。",
+      button: "論文を見る",
     },
     about: {
       title: "協会について",
