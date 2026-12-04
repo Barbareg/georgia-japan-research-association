@@ -450,11 +450,11 @@ export default function Page() {
               </div>
               <div className="journey-cards">
                 <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parts_of_Old_Tbilisi,_historical_center_of_Tbilisi,_Georgia.jpg" alt="Historic Abanotubani district and Narikala, Old Tbilisi, Georgia" loading="lazy" />
+                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Historic Abanotubani district and Narikala, Old Tbilisi, Georgia" loading="lazy" />
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="გერგეტის სამება, ყაზბეგი — Gergeti Trinity Church" loading="lazy" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
                   <span className="journey-card-label">02 / GEORGIA</span><strong>{lang === "ka" ? "ქართული მემკვიდრეობა" : lang === "ja" ? "ジョージアの遺産" : "Georgian heritage"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-academic" onClick={() => navigate("research")}>
@@ -520,7 +520,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="გერგეტის სამება, ყაზბეგი — Gergeti Trinity Church" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -705,7 +705,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -739,7 +739,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -782,7 +782,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi,_Old_Tbilisi_from_Narikala,_Georgia.jpg" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -837,7 +837,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -886,7 +886,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -935,7 +935,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
