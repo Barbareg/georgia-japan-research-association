@@ -433,11 +433,11 @@ export default function Page() {
 
               <div className="hero-postcard-wall" aria-label="Georgia and Japan in photographs">
                 <figure className="hero-postcard hero-postcard-main">
-                  <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" />
+                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1400&q=90" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" />
                   <figcaption>JAPAN <span>日本</span></figcaption>
                 </figure>
                 <figure className="hero-postcard hero-postcard-side">
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="სვანეთის ისტორიული კოშკები, უშგული — Svan towers in Ushguli, Georgia" loading="eager" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="ძველი თბილისი და ნარიყალას ციხე, საქართველო — Old Tbilisi and Narikala, Georgia" loading="eager" />
                   <figcaption>GEORGIA <span>საქართველო</span></figcaption>
                 </figure>
                 <div className="hero-postcard-note">RESEARCH · CULTURE · CONNECTION</div>
@@ -471,11 +471,11 @@ export default function Page() {
               </div>
               <div className="journey-cards">
                 <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
-                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                  <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="ისტორიული სვანური კოშკები უშგულში, საქართველო" loading="lazy" />
                   <span className="journey-card-label">02 / GEORGIA</span><strong>{lang === "ka" ? "ქართული მემკვიდრეობა" : lang === "ja" ? "ジョージアの遺産" : "Georgian heritage"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-academic" onClick={() => navigate("research")}>
