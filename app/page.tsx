@@ -187,9 +187,9 @@ const copy = {
 
 const sectionIds: Section[] = [
   "home",
+  "about",
   "articles",
   "research",
-  "about",
   "students",
   "programs",
   "events",
