@@ -72,6 +72,13 @@ const copy = {
     researchSectionTitle: "Research resources",
     researchSectionBody: "Explore academic publications and discover reliable sources about Japan, Georgia and international cooperation.",
     researchSectionLabel: "Academic library",
+    eventsPreviewTitle: "Upcoming events",
+    eventsPreviewBody: "Confirmed event dates and participation details will appear here as soon as they are announced.",
+    eventsPreviewStatus: "No confirmed dates published yet",
+    eventsPreviewAction: "View events",
+    updatesPreviewTitle: "Research & publications",
+    updatesPreviewBody: "Explore scholarly publications indexed by OpenAlex, with Crossref as a supporting source.",
+    updatesPreviewAction: "Explore research",
     
   },
   ka: {
@@ -116,6 +123,13 @@ const copy = {
     researchSectionTitle: "კვლევითი რესურსები",
     researchSectionBody: "აღმოაჩინეთ სამეცნიერო პუბლიკაციები და სანდო წყაროები იაპონიის, საქართველოსა და საერთაშორისო თანამშრომლობის შესახებ.",
     researchSectionLabel: "სამეცნიერო ბიბლიოთეკა",
+    eventsPreviewTitle: "მომავალი ღონისძიებები",
+    eventsPreviewBody: "დადასტურებული ღონისძიებების თარიღები და მონაწილეობის დეტალები აქ გამოქვეყნდება მათი გამოცხადებისთანავე.",
+    eventsPreviewStatus: "ამ ეტაპზე დადასტურებული თარიღები გამოქვეყნებული არ არის",
+    eventsPreviewAction: "ღონისძიებების ნახვა",
+    updatesPreviewTitle: "კვლევა და პუბლიკაციები",
+    updatesPreviewBody: "მოძებნეთ OpenAlex-ში ინდექსირებული სამეცნიერო პუბლიკაციები; დამატებით წყაროდ გამოიყენება Crossref.",
+    updatesPreviewAction: "კვლევის ნახვა"
     
   },
   ja: {
@@ -160,6 +174,13 @@ const copy = {
     researchSectionTitle: "研究資料",
     researchSectionBody: "日本、ジョージア、国際協力に関する学術論文や信頼できる資料をご覧ください。",
     researchSectionLabel: "学術ライブラリー",
+    eventsPreviewTitle: "今後のイベント",
+    eventsPreviewBody: "確定したイベントの日程と参加方法は、発表され次第こちらに掲載します。",
+    eventsPreviewStatus: "現在、確定した日程は掲載されていません",
+    eventsPreviewAction: "イベントを見る",
+    updatesPreviewTitle: "研究・出版物",
+    updatesPreviewBody: "OpenAlexに収録された学術出版物を検索できます。Crossrefも補助的な情報源として利用します。",
+    updatesPreviewAction: "研究を見る"
     
   },
 } as const;
@@ -494,6 +515,26 @@ export default function Page() {
                   {t.nav.students} <span>↗</span>
                 </button>
               </article>
+            </section>
+
+            <section className="home-next-section section-wrap">
+              <div className="home-next-card home-events-card">
+                <span className="mini-label">GEORGIA × JAPAN / EVENTS</span>
+                <h2>{c.eventsPreviewTitle}</h2>
+                <p>{c.eventsPreviewBody}</p>
+                <span className="home-next-status">{c.eventsPreviewStatus}</span>
+                <button className="home-next-link" onClick={() => navigate("events")}>
+                  {c.eventsPreviewAction} <span>↗</span>
+                </button>
+              </div>
+              <div className="home-next-card home-research-card">
+                <span className="mini-label">ACADEMIC KNOWLEDGE</span>
+                <h2>{c.updatesPreviewTitle}</h2>
+                <p>{c.updatesPreviewBody}</p>
+                <button className="home-next-link" onClick={() => navigate("articles")}>
+                  {c.updatesPreviewAction} <span>↗</span>
+                </button>
+              </div>
             </section>
           </>
         )}
