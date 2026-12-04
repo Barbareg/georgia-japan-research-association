@@ -481,6 +481,21 @@ export default function Page() {
 
             <p className="page-intro">{c.searchBody}</p>
 
+            <div className="culture-gallery gallery-research" aria-label="Georgia and Japan cultural photography">
+              <figure className="culture-photo culture-photo-japan">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-georgia">
+                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-bridge">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <figcaption><span>03</span> SHARED HORIZONS</figcaption>
+              </figure>
+            </div>
+
             <div className="search-panel">
               <div className="search-panel-heading">
                 <div>
@@ -650,6 +665,21 @@ export default function Page() {
               <span className="hero-period">.</span>
             </h1>
             <p className="page-intro">{c.researchSectionBody}</p>
+
+            <div className="culture-gallery gallery-library" aria-label="Georgia and Japan cultural photography">
+              <figure className="culture-photo culture-photo-japan">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-georgia">
+                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-bridge">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <figcaption><span>03</span> SHARED HORIZONS</figcaption>
+              </figure>
+            </div>
             <div className="research-highlight">
               <span className="research-highlight-mark">研究</span>
               <div>
@@ -669,6 +699,21 @@ export default function Page() {
             <div className="page-kicker">04 / {t.nav.events}</div>
             <h1>{t.events.title}<span className="hero-period">.</span></h1>
             <p className="page-intro">{t.events.body}</p>
+
+            <div className="culture-gallery gallery-events" aria-label="Georgia and Japan cultural photography">
+              <figure className="culture-photo culture-photo-japan">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-georgia">
+                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-bridge">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <figcaption><span>03</span> SHARED HORIZONS</figcaption>
+              </figure>
+            </div>
             <div className="information-grid">
               <article className="information-card information-card-featured">
                 <span className="information-number">01</span>
@@ -697,6 +742,21 @@ export default function Page() {
             <div className="page-kicker">05 / {t.nav.programs}</div>
             <h1>{t.programs.title}<span className="hero-period">.</span></h1>
             <p className="page-intro">{t.programs.body}</p>
+
+            <div className="culture-gallery gallery-programs" aria-label="Georgia and Japan cultural photography">
+              <figure className="culture-photo culture-photo-japan">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-georgia">
+                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-bridge">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <figcaption><span>03</span> SHARED HORIZONS</figcaption>
+              </figure>
+            </div>
             <div className="information-grid programs-grid">
               <article className="information-card information-card-featured">
                 <span className="information-number">01</span>
@@ -737,6 +797,21 @@ export default function Page() {
               <span className="hero-period">.</span>
             </h1>
 
+
+            <div className="culture-gallery gallery-about" aria-label="Georgia and Japan cultural photography">
+              <figure className="culture-photo culture-photo-japan">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-georgia">
+                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-bridge">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <figcaption><span>03</span> SHARED HORIZONS</figcaption>
+              </figure>
+            </div>
             <div className="editorial-layout">
               <p className="editorial-lead">
                 {c.discoverTitle}
@@ -771,6 +846,21 @@ export default function Page() {
               <span className="hero-period">.</span>
             </h1>
 
+
+            <div className="culture-gallery gallery-students" aria-label="Georgia and Japan cultural photography">
+              <figure className="culture-photo culture-photo-japan">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-georgia">
+                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-bridge">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <figcaption><span>03</span> SHARED HORIZONS</figcaption>
+              </figure>
+            </div>
             <div className="student-feature">
               <div className="student-mark">学</div>
 
@@ -805,6 +895,21 @@ export default function Page() {
               <span className="hero-period">.</span>
             </h1>
 
+
+            <div className="culture-gallery gallery-contact" aria-label="Georgia and Japan cultural photography">
+              <figure className="culture-photo culture-photo-japan">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-georgia">
+                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
+              </figure>
+              <figure className="culture-photo culture-photo-bridge">
+                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <figcaption><span>03</span> SHARED HORIZONS</figcaption>
+              </figure>
+            </div>
             <div className="contact-panel">
               <span className="mini-label">
                 {c.contactKicker}
