@@ -433,11 +433,11 @@ export default function Page() {
 
               <div className="hero-postcard-wall" aria-label="Georgia and Japan in photographs">
                 <figure className="hero-postcard hero-postcard-main">
-                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=90" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" />
+                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=90" alt="Traditional Kyoto streetscape in Japan" />
                   <figcaption>JAPAN <span>日本</span></figcaption>
                 </figure>
                 <figure className="hero-postcard hero-postcard-side">
-                  <img src="https://places.georgia.travel/_next/image?q=85&url=https%3A%2F%2Fapi-places.georgia.travel%2Fstorage%2Fimages%2F970x620%2F6%2811%29.webp&w=3840" alt="ძველი თბილისი და ნარიყალას ციხე, საქართველო — Old Tbilisi and Narikala, Georgia" loading="eager" />
+                  <img src="https://places.georgia.travel/_next/image?q=85&url=https%3A%2F%2Fapi-places.georgia.travel%2Fstorage%2Fimages%2F970x620%2F6%2811%29.webp&w=3840" alt="Mountain village and historic towers in Svaneti, Georgia" loading="eager" />
                   <figcaption>GEORGIA <span>საქართველო</span></figcaption>
                 </figure>
                 <div className="hero-postcard-note">RESEARCH · CULTURE · CONNECTION</div>
