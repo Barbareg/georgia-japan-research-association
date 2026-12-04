@@ -450,7 +450,7 @@ export default function Page() {
               </div>
               <div className="journey-cards">
                 <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
-                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Historic Abanotubani district and Narikala, Old Tbilisi, Georgia" loading="lazy" />
+                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
@@ -520,7 +520,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Old Town and Narikala, Tbilisi, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -705,7 +705,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -739,7 +739,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Svan towers in Ushguli, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -782,7 +782,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi,_Old_Tbilisi_from_Narikala,_Georgia.jpg" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi,_Old_Tbilisi_from_Narikala,_Georgia.jpg" alt="Old Tbilisi viewed from Narikala, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
