@@ -950,9 +950,22 @@ export default function Page() {
               </div>
             </div>
 
+            <div className="student-opportunities">
+              <article className="student-opportunity">
+                <span className="opportunity-number">01 / EXCHANGE</span>
+                <h2>{t.students.exchangeTitle}</h2>
+                <p>{t.students.exchangeBody}</p>
+              </article>
+              <article className="student-opportunity">
+                <span className="opportunity-number">02 / CAMPS</span>
+                <h2>{t.students.campTitle}</h2>
+                <p>{t.students.campBody}</p>
+              </article>
+            </div>
+
             <div className="student-note">
-              <span>01 —</span>
-              <p>{c.comingSoon}</p>
+              <span>INFO —</span>
+              <p>{t.students.opportunityNote}</p>
             </div>
           </section>
         )}
