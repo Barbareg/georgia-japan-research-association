@@ -117,7 +117,7 @@ export const translations: Record<Lang, Dict> = {
       articles: "სტატიები",
       research: "კვლევა",
       programs: "პროგრამები",
-      events: "ივენთები",
+      events: "ღონისძიებები",
       about: "ჩვენ შესახებ",
       students: "სტუდენტებისთვის",
       contact: "კონტაქტი",
