@@ -412,11 +412,11 @@ export default function Page() {
 
               <div className="hero-postcard-wall" aria-label="Georgia and Japan in photographs">
                 <figure className="hero-postcard hero-postcard-main">
-                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=88" alt="Traditional streets of Kyoto, Japan" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi_Inari-taisha_Shrine.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" />
                   <figcaption>JAPAN <span>日本</span></figcaption>
                 </figure>
                 <figure className="hero-postcard hero-postcard-side">
-                  <div className="hero-georgia-art" role="img" aria-label="Abstract Georgian-inspired colors" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi,_Old_Tbilisi_from_Narikala,_Georgia.jpg" alt="ძველი თბილისი ნარიყალადან — Old Tbilisi from Narikala" loading="eager" />
                   <figcaption>GEORGIA <span>საქართველო</span></figcaption>
                 </figure>
                 <div className="hero-postcard-stamp">GJRA<br/><span>TBILISI × TOKYO</span></div>
@@ -451,11 +451,11 @@ export default function Page() {
               </div>
               <div className="journey-cards">
                 <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
-                  <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1000&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi_Inari-taisha_Shrine.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
-                  <div className="journey-georgia-art" role="img" aria-label="Abstract Georgian-inspired colors" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="გერგეტის სამება, ყაზბეგი — Gergeti Trinity Church" loading="lazy" />
                   <span className="journey-card-label">02 / GEORGIA</span><strong>{lang === "ka" ? "ქართული მემკვიდრეობა" : lang === "ja" ? "ジョージアの遺産" : "Georgian heritage"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-academic" onClick={() => navigate("research")}>
@@ -517,11 +517,11 @@ export default function Page() {
 
             <div className="culture-gallery gallery-research" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi_Inari-taisha_Shrine.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="გერგეტის სამება, ყაზბეგი — Gergeti Trinity Church" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
