@@ -833,7 +833,7 @@ export default function Page() {
 
             <div className="culture-gallery gallery-about" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://images.unsplash.com/commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
@@ -841,7 +841,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" loading="lazy" />
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" loading="lazy" />
                 <figcaption><span>03</span> JAPAN · NATURE</figcaption>
               </figure>
             </div>
@@ -882,7 +882,7 @@ export default function Page() {
 
             <div className="culture-gallery gallery-students" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://images.unsplash.com/upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" loading="lazy" />
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
@@ -939,7 +939,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
                 <figcaption><span>03</span> JAPAN · HERITAGE</figcaption>
               </figure>
             </div>
