@@ -878,7 +878,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Old Town and Narikala, Tbilisi, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -927,7 +927,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Historic Svan towers in Ushguli, Georgia" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -976,7 +976,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Tbilisi and Georgian cultural heritage" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Svan towers in Ushguli, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
