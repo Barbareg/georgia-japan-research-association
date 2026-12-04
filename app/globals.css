@@ -682,3 +682,132 @@ body{background:#fbfaf6;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
 .journey-georgia-art{width:100%;height:100%;min-height:200px;background:linear-gradient(145deg,#f4e8d2 0 34%,#8d2635 34% 49%,#fff 49% 65%,#263b67 65% 100%);position:absolute;inset:0}
 .journey-card-georgia{position:relative}
 .journey-card-georgia .journey-card-label,.journey-card-georgia strong,.journey-card-georgia i{position:relative;z-index:1}
+
+
+/* Final editorial refinement — clearer hierarchy, calmer spacing and responsive navigation */
+:root{
+  --ink:#172b3c;
+  --muted:#64727a;
+  --paper:#fbfaf6;
+  --red:#bd5961;
+  --navy:#183b55;
+  --teal:#2f827b;
+  --gold:#d8a94f;
+  --line:#e8e2d8;
+}
+html{scroll-padding-top:96px}
+body{background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.site-header{
+  position:sticky;top:0;z-index:30;
+  min-height:82px;
+  border-bottom:1px solid rgba(24,59,85,.1);
+  background:rgba(251,250,246,.94);
+  backdrop-filter:blur(16px);
+  box-shadow:0 7px 24px rgba(24,59,85,.045);
+}
+.brand{gap:12px;text-decoration:none}
+.brand-logo{
+  background:transparent!important;
+  mix-blend-mode:multiply;
+  object-fit:contain;
+  border:0!important;
+  box-shadow:none!important;
+}
+.brand-name{color:#183b55;font-size:13px;line-height:1.3}
+.brand-name small{font-size:8px;letter-spacing:2.2px}
+.nav-link{font-size:11px;font-weight:600;color:#586975;transition:color .2s ease}
+.nav-link:hover,.nav-link.active{color:#b64f5b}
+.nav-link::after{height:2px;border-radius:2px;background:#bd5961}
+.language-switch{padding:3px;border:1px solid #e8e2d8;background:#fff}
+.language{font-size:10px;font-weight:700;color:#62717a}
+.language.active{background:#183b55;color:#fff}
+.assistant-launcher{border-color:#d9e0df!important;font-weight:700!important}
+.hero{
+  min-height:620px;
+  padding-top:clamp(50px,6vw,82px);
+  background-position:center 48%;
+}
+.hero-copy{max-width:570px}
+.hero h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:500;
+  letter-spacing:-2px;
+  text-wrap:balance;
+}
+.hero-lead{font-family:Georgia,"Times New Roman",serif;line-height:1.45}
+.hero-description{line-height:1.85}
+.hero-postcard{border:1px solid rgba(255,255,255,.7)}
+.hero-postcard-main img,.hero-postcard-side img{object-position:center}
+.hero-postcard-note{letter-spacing:1.35px}
+.button{font-weight:700;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(10,28,41,.14)}
+.section-wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto}
+.intro-content h2,.journey-heading h2,.inner-page h1,.information-card h2,.information-card h3{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:500;
+}
+.intro-content h2{letter-spacing:-.9px}
+.journey-card{isolation:isolate;outline-offset:4px}
+.journey-card img{filter:saturate(.9);transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .4s ease}
+.journey-card:hover img{filter:saturate(1.06)}
+.feature-card{transition:transform .25s ease,box-shadow .25s ease}
+.feature-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(24,59,85,.12)}
+.inner-page{max-width:1180px}
+.page-kicker,.mini-label{font-weight:800;letter-spacing:2px}
+.page-intro{max-width:760px;color:#5d6b72}
+.culture-photo{background:#e7e3d9}
+.culture-photo img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .4s ease}
+.search-panel,.contact-panel,.research-highlight,.student-feature{border:1px solid rgba(24,59,85,.07)}
+.search-form input{min-height:52px;border:1px solid #d9dfda;border-radius:4px;background:#fff;padding:0 16px;color:#183b55}
+.search-form input:focus{border-color:#2f827b;outline:3px solid rgba(47,130,123,.14)}
+.search-form .button{min-height:52px}
+.result-card{border-bottom:1px solid #e7e3da}
+.result-card h3{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+.contact-link{transition:transform .2s ease,border-color .2s ease}
+.contact-link:hover{transform:translateY(-2px);border-color:#bd5961}
+.site-footer{padding-top:36px;padding-bottom:34px}
+.site-footer a{transition:color .2s ease}
+.site-footer a:hover{color:#bd5961}
+:focus-visible{outline-color:#2f827b!important}
+@media(max-width:1180px){
+  .site-header{min-height:76px;gap:12px;padding-inline:24px}
+  .brand{flex:0 1 220px}
+  .main-nav{order:5;flex:1 0 100%;justify-content:flex-start;gap:22px;padding:2px 0 8px}
+  .site-header{flex-wrap:wrap}
+  .nav-link{font-size:11px}
+  .hero{min-height:580px}
+  .hero-postcard-wall{width:min(38vw,420px);right:4vw}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:145px}
+  .site-header{position:sticky;top:0;gap:8px;padding:9px 16px 7px}
+  .brand{flex:1 1 55%;min-width:0;gap:9px}
+  .brand-logo{width:43px;height:43px}
+  .brand-name{font-size:10px;max-width:190px}
+  .brand-name small{font-size:7px;letter-spacing:1.7px}
+  .language-switch{margin-left:auto}
+  .main-nav{order:5;flex:1 0 100%;gap:19px;padding:4px 0 5px}
+  .nav-link{font-size:10px}
+  .assistant-launcher{height:31px!important;padding:0 9px!important;font-size:9px!important}
+  .assistant-panel{top:132px!important}
+  .section-wrap{width:calc(100% - 36px)}
+  .hero{min-height:700px;padding:32px 20px 0;background-position:57% center}
+  .hero-copy{padding:8px 0 12px}
+  .hero h1{font-size:clamp(38px,9.7vw,54px);letter-spacing:-1.6px}
+  .hero-postcard-wall{width:min(88vw,380px);height:235px;margin:4px auto 24px}
+  .intro-section{padding-top:54px}
+  .journey-heading h2{font-size:30px}
+  .feature-card{min-height:205px}
+}
+@media(max-width:420px){
+  .brand-name{max-width:150px;font-size:9px}
+  .main-nav{gap:16px}
+  .nav-link{font-size:9px}
+  .assistant-launcher-label{font-size:9px}
+  .hero{min-height:680px}
+  .hero-postcard-wall{height:210px}
+  .section-wrap{width:calc(100% - 30px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
