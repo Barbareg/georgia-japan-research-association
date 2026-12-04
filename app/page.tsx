@@ -16,6 +16,7 @@ type Section =
   | "research"
   | "about"
   | "students"
+  | "events"
   | "contact";
 
 interface PaperItem {
@@ -168,6 +169,7 @@ const sectionIds: Section[] = [
   "research",
   "about",
   "students",
+  "events",
   "contact",
 ];
 
@@ -658,10 +660,37 @@ export default function Page() {
           </section>
         )}
 
+        {section === "events" && (
+          <section className="inner-page section-wrap">
+            <div className="page-kicker">
+              04 / {t.nav.events}
+            </div>
+
+            <h1>
+              {t.events.title}
+              <span className="hero-period">.</span>
+            </h1>
+
+            <p className="page-intro">{t.events.body}</p>
+
+            <div className="events-empty">
+              <div className="events-empty-mark" aria-hidden="true">
+                <span>日</span>
+              </div>
+              <div className="events-empty-copy">
+                <span className="mini-label">{t.nav.events}</span>
+                <h2>{t.events.title}</h2>
+                <p>{t.events.empty}</p>
+                <span className="events-empty-note">{c.comingSoon}</span>
+              </div>
+            </div>
+          </section>
+        )}
+
         {section === "about" && (
           <section className="inner-page section-wrap">
             <div className="page-kicker">
-              04 / {c.aboutKicker}
+              05 / {c.aboutKicker}
             </div>
 
             <h1>
@@ -695,7 +724,7 @@ export default function Page() {
         {section === "students" && (
           <section className="inner-page section-wrap">
             <div className="page-kicker">
-              05 / {c.studentsKicker}
+              06 / {c.studentsKicker}
             </div>
 
             <h1>
@@ -729,7 +758,7 @@ export default function Page() {
         {section === "contact" && (
           <section className="inner-page section-wrap">
             <div className="page-kicker">
-              06 / CONTACT
+              07 / CONTACT
             </div>
 
             <h1>
