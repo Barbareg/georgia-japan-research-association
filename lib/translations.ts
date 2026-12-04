@@ -39,7 +39,7 @@ type Dict = {
     detailsTitle: string; detailsBody: string;
   };
   about: { title: string; body: string };
-  students: { title: string; body: string };
+  students: { title: string; body: string; exchangeTitle: string; exchangeBody: string; campTitle: string; campBody: string; opportunityNote: string };
   contact: { title: string; empty: string };
 };
 
@@ -104,6 +104,11 @@ export const translations: Record<Lang, Dict> = {
     students: {
       title: "For Students and Young Researchers",
       body: "The association supports students and young researchers working on Japan-related topics.",
+      exchangeTitle: "Student exchange programs",
+      exchangeBody: "Discover opportunities for academic exchange between Georgia and Japan, including short-term study visits, university partnerships, language learning and cultural immersion. Confirmed calls, eligibility criteria and application dates will be announced when available.",
+      campTitle: "Educational and cultural camps",
+      campBody: "Take part in future themed camps featuring Japanese and Georgian language practice, workshops, cultural activities, teamwork and meetings with students from both countries. Details will be published once each camp is confirmed.",
+      opportunityNote: "These opportunities are being developed. No active application or registration period has been announced yet.",
     },
     contact: {
       title: "Contact",
@@ -171,6 +176,11 @@ export const translations: Record<Lang, Dict> = {
     students: {
       title: "სტუდენტებისა და ახალგაზრდა მკვლევრებისთვის",
       body: "ასოციაცია მხარს უჭერს სტუდენტებსა და ახალგაზრდა მკვლევრებს, რომლებიც იაპონიასთან დაკავშირებულ საკითხებს იკვლევენ.",
+      exchangeTitle: "სტუდენტთა გაცვლითი პროგრამები",
+      exchangeBody: "გაეცანით საქართველოსა და იაპონიას შორის აკადემიური გაცვლის შესაძლებლობებს: მოკლევადიან სასწავლო ვიზიტებს, უნივერსიტეტებს შორის თანამშრომლობას, ენის შესწავლასა და კულტურულ გამოცდილებას. დადასტურებული პროგრამების პირობები, მონაწილეობის კრიტერიუმები და განაცხადების ვადები გამოქვეყნდება მათი გამოცხადების შემდეგ.",
+      campTitle: "საგანმანათლებლო და კულტურული ბანაკები",
+      campBody: "დაგეგმილი ბანაკები გააერთიანებს ქართულ და იაპონურ ენებში პრაქტიკას, შემოქმედებით და საგანმანათლებლო ვორქშოფებს, კულტურულ აქტივობებს, გუნდურ მუშაობასა და ორივე ქვეყნის სტუდენტებთან交流ს.",
+      opportunityNote: "ეს შესაძლებლობები განვითარების პროცესშია. ამ ეტაპზე განაცხადებისა და რეგისტრაციის მიღების აქტიური ვადა გამოცხადებული არ არის.",
     },
     contact: {
       title: "კონტაქტი",
@@ -238,6 +248,11 @@ export const translations: Record<Lang, Dict> = {
     students: {
       title: "学生・若手研究者の方へ",
       body: "本協会は、日本に関するテーマに取り組む学生や若手研究者を支援しています。",
+      exchangeTitle: "学生交換プログラム",
+      exchangeBody: "ジョージアと日本の学術交流の機会として、短期留学、大学間連携、語学学習、文化体験などを紹介します。募集条件、応募資格、申請期間は、内容が確定次第掲載します。",
+      campTitle: "教育・文化キャンプ",
+      campBody: "今後開催予定のキャンプでは、ジョージア語・日本語の練習、ワークショップ、文化活動、チームワーク、両国の学生との交流などを予定しています。詳細は確定後に掲載します。",
+      opportunityNote: "これらの機会は現在準備中です。現時点で募集中の申請・登録期間はありません。
     },
     contact: {
       title: "お問い合わせ",
