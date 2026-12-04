@@ -412,14 +412,13 @@ export default function Page() {
 
               <div className="hero-postcard-wall" aria-label="Georgia and Japan in photographs">
                 <figure className="hero-postcard hero-postcard-main">
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari Shrine in Kyoto, Japan" />
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" />
                   <figcaption>JAPAN <span>日本</span></figcaption>
                 </figure>
                 <figure className="hero-postcard hero-postcard-side">
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi,_Old_Tbilisi_2,_Georgia.jpg" alt="ძველი თბილისი ნარიყალადან — Old Tbilisi from Narikala" loading="eager" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="სვანეთის ისტორიული კოშკები, უშგული — Svan towers in Ushguli, Georgia" loading="eager" />
                   <figcaption>GEORGIA <span>საქართველო</span></figcaption>
                 </figure>
-                <div className="hero-postcard-stamp">GJRA<br/><span>TBILISI × TOKYO</span></div>
                 <div className="hero-postcard-note">RESEARCH · CULTURE · CONNECTION</div>
               </div>
 
