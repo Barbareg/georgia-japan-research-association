@@ -335,7 +335,9 @@ export default function Page() {
             >
               {id === "research"
                 ? c.researchPageNav
-                : t.nav[id]}
+                : id === "programs"
+                  ? (lang === "ka" ? "გაცვლითი პროგრამები" : lang === "ja" ? "交換プログラム" : "Exchange Programs")
+                  : t.nav[id]}
             </button>
           ))}
         </nav>
