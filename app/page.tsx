@@ -16,6 +16,7 @@ type Section =
   | "research"
   | "about"
   | "students"
+  | "programs"
   | "events"
   | "contact";
 
@@ -169,6 +170,7 @@ const sectionIds: Section[] = [
   "research",
   "about",
   "students",
+  "programs",
   "events",
   "contact",
 ];
@@ -443,8 +445,8 @@ export default function Page() {
                 <span className="feature-symbol">↔</span>
                 <h3>{c.exchange}</h3>
                 <p>{c.exchangeBody}</p>
-                <button onClick={() => navigate("about")}>
-                  {c.explore} <span>↗</span>
+                <button onClick={() => navigate("programs")}>
+                  {t.nav.programs} <span>↗</span>
                 </button>
               </article>
 
@@ -662,27 +664,62 @@ export default function Page() {
 
         {section === "events" && (
           <section className="inner-page section-wrap">
-            <div className="page-kicker">
-              04 / {t.nav.events}
-            </div>
-
-            <h1>
-              {t.events.title}
-              <span className="hero-period">.</span>
-            </h1>
-
+            <div className="page-kicker">04 / {t.nav.events}</div>
+            <h1>{t.events.title}<span className="hero-period">.</span></h1>
             <p className="page-intro">{t.events.body}</p>
+            <div className="information-grid">
+              <article className="information-card information-card-featured">
+                <span className="information-number">01</span>
+                <span className="information-symbol">◷</span>
+                <h2>{t.events.upcomingTitle}</h2>
+                <p>{t.events.upcomingBody}</p>
+                <span className="information-status">{t.events.noDates}</span>
+              </article>
+              <article className="information-card">
+                <span className="information-number">02</span>
+                <span className="information-symbol">記</span>
+                <h2>{t.events.pastTitle}</h2>
+                <p>{t.events.pastBody}</p>
+                <span className="information-status">{t.events.archiveNote}</span>
+              </article>
+            </div>
+            <div className="information-note">
+              <span className="mini-label">{t.events.detailsTitle}</span>
+              <p>{t.events.detailsBody}</p>
+            </div>
+          </section>
+        )}
 
-            <div className="events-empty">
-              <div className="events-empty-mark" aria-hidden="true">
-                <span>日</span>
-              </div>
-              <div className="events-empty-copy">
-                <span className="mini-label">{t.nav.events}</span>
-                <h2>{t.events.title}</h2>
-                <p>{t.events.empty}</p>
-                <span className="events-empty-note">{c.comingSoon}</span>
-              </div>
+        {section === "programs" && (
+          <section className="inner-page section-wrap">
+            <div className="page-kicker">05 / {t.nav.programs}</div>
+            <h1>{t.programs.title}<span className="hero-period">.</span></h1>
+            <p className="page-intro">{t.programs.body}</p>
+            <div className="information-grid programs-grid">
+              <article className="information-card information-card-featured">
+                <span className="information-number">01</span>
+                <span className="information-symbol">↔</span>
+                <h2>{t.programs.studentTitle}</h2>
+                <p>{t.programs.studentBody}</p>
+              </article>
+              <article className="information-card">
+                <span className="information-number">02</span>
+                <span className="information-symbol">学</span>
+                <h2>{t.programs.researchTitle}</h2>
+                <p>{t.programs.researchBody}</p>
+              </article>
+              <article className="information-card">
+                <span className="information-number">03</span>
+                <span className="information-symbol">文</span>
+                <h2>{t.programs.cultureTitle}</h2>
+                <p>{t.programs.cultureBody}</p>
+              </article>
+            </div>
+            <div className="information-note">
+              <span className="mini-label">{t.programs.howTitle}</span>
+              <p>{t.programs.howBody}</p>
+              <p className="information-status">{t.programs.availabilityNote}</p>
+              <a className="information-contact" href="mailto:contact.gjajs@gmail.com">{t.programs.contactLink} ↗</a>
             </div>
           </section>
         )}
@@ -690,7 +727,7 @@ export default function Page() {
         {section === "about" && (
           <section className="inner-page section-wrap">
             <div className="page-kicker">
-              05 / {c.aboutKicker}
+              06 / {c.aboutKicker}
             </div>
 
             <h1>
@@ -724,7 +761,7 @@ export default function Page() {
         {section === "students" && (
           <section className="inner-page section-wrap">
             <div className="page-kicker">
-              06 / {c.studentsKicker}
+              07 / {c.studentsKicker}
             </div>
 
             <h1>
@@ -758,7 +795,7 @@ export default function Page() {
         {section === "contact" && (
           <section className="inner-page section-wrap">
             <div className="page-kicker">
-              07 / CONTACT
+              08 / CONTACT
             </div>
 
             <h1>
