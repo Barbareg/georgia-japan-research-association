@@ -261,3 +261,15 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
   .assistant-panel { right: 16px; bottom: 84px; }
   .auth-dialog { padding: 25px 20px; }
 }
+
+
+/* Events page */
+.events-empty { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 32px; align-items: center; max-width: 850px; margin-top: 48px; padding: 38px; border: 1px solid #e2e0ec; border-top: 3px solid var(--red); border-radius: 6px; background: linear-gradient(125deg, #f0edf9, #e8f3f0 60%, #fbf0df); }
+.events-empty-mark { width: 140px; height: 140px; display: grid; place-items: center; border-radius: 50%; background: linear-gradient(145deg, #7560c9, #178f8a); color: white; font-family: Georgia, serif; font-size: 62px; }
+.events-empty-copy h2 { margin: 9px 0 12px; color: #293b69; font: 500 28px Georgia, serif; }
+.events-empty-copy p { margin: 0; color: #4e5c62; font-size: 14px; line-height: 1.8; }
+.events-empty-note { display: block; margin-top: 14px; color: #7a8588; font-size: 11px; }
+@media (max-width: 700px) {
+  .events-empty { grid-template-columns: 1fr; gap: 22px; padding: 24px; }
+  .events-empty-mark { width: 92px; height: 92px; font-size: 42px; }
+}
