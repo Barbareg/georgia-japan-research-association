@@ -412,11 +412,11 @@ export default function Page() {
 
               <div className="hero-postcard-wall" aria-label="Georgia and Japan in photographs">
                 <figure className="hero-postcard hero-postcard-main">
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi_Inari-taisha_Shrine.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari Shrine in Kyoto, Japan" />
                   <figcaption>JAPAN <span>日本</span></figcaption>
                 </figure>
                 <figure className="hero-postcard hero-postcard-side">
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi,_Old_Tbilisi_from_Narikala,_Georgia.jpg" alt="ძველი თბილისი ნარიყალადან — Old Tbilisi from Narikala" loading="eager" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tbilisi,_Old_Tbilisi_2,_Georgia.jpg" alt="ძველი თბილისი ნარიყალადან — Old Tbilisi from Narikala" loading="eager" />
                   <figcaption>GEORGIA <span>საქართველო</span></figcaption>
                 </figure>
                 <div className="hero-postcard-stamp">GJRA<br/><span>TBILISI × TOKYO</span></div>
@@ -451,7 +451,7 @@ export default function Page() {
               </div>
               <div className="journey-cards">
                 <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chureito_Pagoda_and_Mount_Fuji.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parts_of_Old_Tbilisi,_historical_center_of_Tbilisi,_Georgia.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
@@ -517,7 +517,7 @@ export default function Page() {
 
             <div className="culture-gallery gallery-research" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi_Inari-taisha_Shrine.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
