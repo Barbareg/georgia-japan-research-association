@@ -451,7 +451,7 @@ export default function Page() {
               </div>
               <div className="journey-cards">
                 <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
-                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parts_of_Old_Tbilisi,_historical_center_of_Tbilisi,_Georgia.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parts_of_Old_Tbilisi,_historical_center_of_Tbilisi,_Georgia.jpg" alt="Historic Abanotubani district and Narikala, Old Tbilisi, Georgia" loading="lazy" />
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
