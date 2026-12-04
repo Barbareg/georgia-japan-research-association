@@ -410,6 +410,19 @@ export default function Page() {
                 </div>
               </div>
 
+              <div className="hero-postcard-wall" aria-label="Georgia and Japan in photographs">
+                <figure className="hero-postcard hero-postcard-main">
+                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=88" alt="Traditional streets of Kyoto, Japan" />
+                  <figcaption>JAPAN <span>日本</span></figcaption>
+                </figure>
+                <figure className="hero-postcard hero-postcard-side">
+                  <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=900&q=88" alt="Caucasus mountains in Georgia" />
+                  <figcaption>GEORGIA <span>საქართველო</span></figcaption>
+                </figure>
+                <div className="hero-postcard-stamp">GJRA<br/><span>TBILISI × TOKYO</span></div>
+                <div className="hero-postcard-note">RESEARCH · CULTURE · CONNECTION</div>
+              </div>
+
               <div className="hero-bottom">
                 <span>TBILISI</span>
                 <span className="bottom-rule" />
@@ -428,6 +441,27 @@ export default function Page() {
               <div className="intro-content">
                 <h2>{c.discoverTitle}</h2>
                 <p>{c.discoverBody}</p>
+              </div>
+            </section>
+
+            <section className="journey-section section-wrap">
+              <div className="journey-heading">
+                <div><span className="mini-label">GEORGIA × JAPAN</span><h2>{lang === "ka" ? "ორი კულტურა — საერთო ხედვა" : lang === "ja" ? "二つの文化、ひとつの視点" : "Two cultures. One shared perspective."}</h2></div>
+                <p>{lang === "ka" ? "აღმოაჩინე აკადემიური კავშირები, ტრადიციები და ახალი შესაძლებლობები." : lang === "ja" ? "学術的なつながり、伝統、そして新しい可能性を発見してください。" : "Explore the academic connections, traditions and new possibilities linking Georgia and Japan."}</p>
+              </div>
+              <div className="journey-cards">
+                <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
+                  <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1000&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                  <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
+                </button>
+                <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
+                  <img src="https://images.unsplash.com/photo-1547448415-e9f5b28e570d?auto=format&fit=crop&w=1000&q=85" alt="Historic architecture in Tbilisi, Georgia" loading="lazy" />
+                  <span className="journey-card-label">02 / GEORGIA</span><strong>{lang === "ka" ? "ქართული მემკვიდრეობა" : lang === "ja" ? "ジョージアの遺産" : "Georgian heritage"}</strong><i>↗</i>
+                </button>
+                <button className="journey-card journey-card-academic" onClick={() => navigate("research")}>
+                  <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=85" alt="Academic library and research books" loading="lazy" />
+                  <span className="journey-card-label">03 / RESEARCH</span><strong>{lang === "ka" ? "კვლევა და ცოდნა" : lang === "ja" ? "研究と知識" : "Research & knowledge"}</strong><i>↗</i>
+                </button>
               </div>
             </section>
 
