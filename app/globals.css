@@ -1021,3 +1021,68 @@ body{background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-s
 /* Header account controls occupy their own row on narrower screens. */
 @media(max-width:1050px){.site-header .account-actions{grid-column:1/-1!important;grid-row:3!important;justify-self:end!important;padding-bottom:8px}}
 @media(max-width:700px){.site-header .account-actions{grid-column:1/-1!important;grid-row:3!important;justify-self:end!important;padding:0 0 7px!important}}
+
+
+/* Final visual pass: let the original Japanese-wave artwork remain visible
+   and keep the header, navigation and assistant controls in a clear hierarchy. */
+.site-header{
+  grid-template-columns:minmax(250px,1fr) auto auto;
+  grid-template-rows:68px 46px;
+  min-height:114px;
+  padding:8px clamp(20px,4.5vw,72px) 0;
+  column-gap:22px;
+  row-gap:0;
+}
+.site-header .brand{grid-column:1;grid-row:1;align-self:center}
+.site-header .language-switch{grid-column:2;grid-row:1;align-self:center}
+.site-header .account-actions{grid-column:3;grid-row:1;align-self:center;justify-self:end}
+.site-header .main-nav{
+  grid-column:1/-1;grid-row:2;min-height:46px;
+  justify-content:center;gap:clamp(16px,2.5vw,34px);
+  border-top:1px solid #eee9e1;
+}
+.site-header .assistant-launcher{
+  position:fixed!important;right:25px!important;bottom:24px!important;
+  top:auto!important;z-index:90!important;
+}
+.hero{
+  background:
+    linear-gradient(105deg,rgba(9,29,43,.55) 0%,rgba(15,47,59,.34) 52%,rgba(15,47,59,.12) 100%),
+    url("/images/japanese-wave.jpg") center 48% / cover no-repeat !important;
+  min-height:650px;
+}
+.hero::before{
+  background:
+    radial-gradient(circle at 78% 18%,rgba(226,183,112,.12),transparent 29%),
+    linear-gradient(90deg,rgba(8,26,39,.08),transparent 70%) !important;
+}
+.hero-copy{position:relative;z-index:2}
+.hero-postcard-wall{z-index:1}
+.hero-postcard-main{transform:rotate(-3deg)}
+.hero-postcard-side{transform:rotate(4deg)}
+.journey-cards{gap:18px}
+.journey-card,.culture-photo{overflow:hidden}
+.journey-card img,.culture-photo img{width:100%;height:100%;object-fit:cover}
+.journey-card strong{max-width:85%;line-height:1.3}
+.inner-page{padding-top:64px;padding-bottom:76px}
+.page-intro{line-height:1.9}
+@media(max-width:1050px){
+  .site-header{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:64px 44px 40px;min-height:148px}
+  .site-header .brand{grid-column:1;grid-row:1}
+  .site-header .language-switch{grid-column:2;grid-row:1}
+  .site-header .account-actions{grid-column:1/-1;grid-row:3;justify-self:end}
+  .site-header .main-nav{grid-column:1/-1;grid-row:2;justify-content:flex-start}
+  .hero{min-height:610px}
+}
+@media(max-width:700px){
+  .site-header{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:54px 42px 36px;min-height:132px;padding:7px 14px 0}
+  .site-header .brand{grid-column:1;grid-row:1}
+  .site-header .language-switch{grid-column:2;grid-row:1}
+  .site-header .main-nav{grid-column:1/-1;grid-row:2;min-height:42px;gap:17px}
+  .site-header .account-actions{grid-column:1/-1;grid-row:3;justify-self:end;padding:0 0 5px!important}
+  .site-header .assistant-launcher{right:15px!important;bottom:15px!important}
+  .hero{min-height:0;padding:38px 20px 0;background-position:58% center!important}
+  .hero-copy{padding:8px 0 18px}
+  .hero-postcard-wall{width:min(88vw,390px);height:260px;margin:8px auto 20px}
+  .inner-page{padding-top:42px;padding-bottom:54px}
+}
