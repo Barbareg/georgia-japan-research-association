@@ -565,7 +565,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1100&q=85" alt="Cherry blossoms in Japan" loading="lazy" />
                 <figcaption><span>03</span> SHARED HORIZONS</figcaption>
               </figure>
             </div>
@@ -827,7 +827,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1100&q=85" alt="Tokyo cityscape in Japan" loading="lazy" />
                 <figcaption><span>03</span> SHARED HORIZONS</figcaption>
               </figure>
             </div>
