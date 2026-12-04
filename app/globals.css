@@ -35,18 +35,19 @@ button { cursor: pointer; }
 button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #bd344080; outline-offset: 3px; }
 .site-shell { min-height: 100vh; overflow: hidden; }
 .site-header {
-  width: 100%; min-height: 94px; padding: 0 clamp(22px, 6vw, 100px);
-  display: flex; align-items: center; justify-content: space-between; gap: 28px;
-  background: rgba(251,248,243,.94); border-bottom: 1px solid var(--line);
+  width: 100%; min-height: 102px; padding: 0 clamp(22px, 5vw, 84px);
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  background: rgba(251,248,243,.97); border-bottom: 1px solid var(--line);
+  box-shadow: 0 8px 28px rgba(32,36,59,.045);
   position: relative; z-index: 5;
 }
-.brand { display: flex; align-items: center; gap: 13px; color: var(--ink); text-decoration: none; min-width: 245px; }
-.brand-logo { width: 62px; height: 62px; object-fit: contain; flex: 0 0 auto; }
-.brand-name { display: flex; flex-direction: column; gap: 5px; font-family: Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 600; letter-spacing: -.2px; }
-.brand-name small { font-family: Arial, sans-serif; font-size: 8px; letter-spacing: 2.5px; color: var(--muted); font-weight: 500; }
+.brand { display: flex; align-items: center; gap: 14px; color: var(--ink); text-decoration: none; min-width: 260px; }
+.brand-logo { width: 68px; height: 68px; object-fit: contain; flex: 0 0 auto; mix-blend-mode: multiply; }
+.brand-name { display: flex; flex-direction: column; gap: 6px; font-family: Georgia, "Times New Roman", serif; font-size: 15px; font-weight: 700; letter-spacing: -.25px; line-height: 1.25; }
+.brand-name small { font-family: Arial, sans-serif; font-size: 9px; letter-spacing: 2.7px; color: var(--muted); font-weight: 600; }
 .brand-name small b { color: var(--red); padding: 0 4px; }
-.main-nav { display: flex; align-items: center; justify-content: center; gap: clamp(13px, 2.1vw, 32px); }
-.nav-link { border: 0; background: transparent; padding: 12px 0; color: #647078; font-size: 12px; letter-spacing: .2px; position: relative; transition: color .2s ease; }
+.main-nav { display: flex; align-items: center; justify-content: center; gap: clamp(12px, 1.7vw, 27px); }
+.nav-link { border: 0; background: transparent; padding: 13px 0; color: #647078; font-size: 13px; font-weight: 500; letter-spacing: .1px; position: relative; transition: color .2s ease; }
 .nav-link::after { content: ""; height: 2px; position: absolute; bottom: 3px; left: 0; width: 0; background: var(--red); transition: width .2s ease; }
 .nav-link:hover, .nav-link.active { color: var(--ink); }
 .nav-link.active::after, .nav-link:hover::after { width: 100%; }
@@ -161,7 +162,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .contact-link-arrow { margin-left: auto; color: var(--red); font-size: 17px; }
 .site-footer { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px clamp(22px, 6vw, 100px); border-top: 1px solid var(--line); color: #7d888a; font-size: 9px; letter-spacing: .7px; }
 .footer-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: Georgia, serif; font-size: 12px; }
-.footer-brand img { width: 38px; height: 38px; object-fit: contain; }
+.footer-brand img { width: 38px; height: 38px; object-fit: contain; mix-blend-mode: multiply; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
 @media (max-width: 1050px) {
@@ -175,7 +176,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
   .site-header { padding-left: 20px; padding-right: 20px; }
   .brand { min-width: 0; }
   .brand-name { font-size: 12px; }
-  .brand-logo { width: 48px; height: 48px; }
+  .brand-logo { width: 50px; height: 50px; }
   .main-nav { gap: 21px; }
   .nav-link { white-space: nowrap; font-size: 11px; }
   .hero { padding: 34px 22px 0; background-position: 56% center; }
