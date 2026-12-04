@@ -188,7 +188,7 @@ export default function AccountAssistant({ lang }: { lang: Lang }) {
           </form>
         </section>
       )}
-      <button className="assistant-launcher" type="button" aria-label={t.assistant} onClick={() => setChatOpen(!chatOpen)}>✦</button>
+      <button className="assistant-launcher" type="button" aria-label={t.assistant} onClick={() => setChatOpen(!chatOpen)}><span className="assistant-launcher-icon">✦</span><span className="assistant-launcher-label">{lang === "ka" ? "ჰკითხე ასისტენტს" : lang === "ja" ? "AIに質問" : "Ask GJRA"}</span></button>
     </>
   );
 }
