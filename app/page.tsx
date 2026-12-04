@@ -776,15 +776,15 @@ export default function Page() {
 
             <div className="culture-gallery gallery-events" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" loading="lazy" />
+                <img src="https://cdn.prod.rexby.com/image/40f701c14c4d45258b3d064257697cb9?format=webp&height=1350&quality=80&width=1080" alt="Traditional Kyoto street beneath cherry blossoms, Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Svan towers in Ushguli, Georgia" loading="lazy" />
+                <img src="https://places.georgia.travel/_next/image?q=75&url=https%3A%2F%2Fapi-places.georgia.travel%2Fstorage%2Fimages%2F970x620%2F6%2811%29.webp&w=3840" alt="Svaneti village and medieval towers beneath the Caucasus Mountains, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto streetscape, Japan" loading="lazy" />
                 <figcaption><span>03</span> JAPAN · HERITAGE</figcaption>
               </figure>
             </div>
@@ -874,15 +874,15 @@ export default function Page() {
 
             <div className="culture-gallery gallery-about" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1100&q=85" alt="Traditional Japanese pagoda and architecture" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Old Town and Narikala, Tbilisi, Georgia" loading="lazy" />
+                <img src="https://www.viaggitribali.it/sites/default/files/images/2024/09/DSC_4668.jpg" alt="Historic Svaneti village and stone towers, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1100&q=85" alt="Japanese landscape and traditional countryside" loading="lazy" />
                 <figcaption><span>03</span> JAPAN · NATURE</figcaption>
               </figure>
             </div>
@@ -922,15 +922,15 @@ export default function Page() {
 
             <div className="culture-gallery gallery-students" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg" alt="Sagano bamboo forest in Arashiyama, Kyoto, Japan" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1100&q=85" alt="Tokyo city streets at dusk, Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_in_Georgia.jpg" alt="Gergeti Trinity Church in Kazbegi, Georgia" loading="lazy" />
+                <img src="https://geotraveltours.com/uploads/post/og_svaneti-towers.webp" alt="Medieval Svaneti watchtower in the Caucasus Mountains, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/photo-1455390582262-044c6de8a77c?auto=format&fit=crop&w=1100&q=85" alt="Academic library and research books" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1455390582262-044c6de8a77c?auto=format&fit=crop&w=1100&q=85" alt="A researcher writing notes at a desk" loading="lazy" />
                 <figcaption><span>03</span> RESEARCH · LEARNING</figcaption>
               </figure>
             </div>
