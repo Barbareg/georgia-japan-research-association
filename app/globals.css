@@ -623,3 +623,54 @@ body{background:#fbfaf6;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
 .assistant-launcher{right:14px;bottom:14px;height:40px;padding:0 13px}.assistant-panel{right:12px;bottom:65px;width:min(calc(100vw - 24px),370px)}
 }
 @media(max-width:420px){.journey-cards{grid-template-columns:1fr}.journey-card:first-child{grid-column:auto}.journey-card{height:205px}.hero-postcard-wall{height:215px}.assistant-launcher-label{font-size:10px}}
+
+
+/* Final corrections: restore the original Japanese-wave hero and integrate the assistant into the header */
+.hero{
+  background:linear-gradient(120deg,rgba(42,55,105,.45),rgba(20,143,138,.18)),#263b67 url("/images/japanese-wave.jpg") center 48%/cover no-repeat !important;
+}
+.hero::before{
+  background:linear-gradient(105deg,rgba(31,43,91,.88) 0%,rgba(42,65,123,.68) 48%,rgba(18,128,128,.22) 100%) !important;
+}
+.hero::after{
+  background:linear-gradient(0deg,rgba(8,25,39,.55),transparent) !important;
+}
+/* The assistant is a compact header action, not a floating bubble over the page */
+.assistant-launcher{
+  position:static !important;
+  inset:auto !important;
+  transform:none !important;
+  width:auto !important;
+  min-width:0;
+  height:36px !important;
+  padding:0 12px !important;
+  border:1px solid #d8d5e7 !important;
+  border-radius:3px !important;
+  background:#fff !important;
+  color:#293b69 !important;
+  box-shadow:none !important;
+  font-size:10px !important;
+  letter-spacing:.15px !important;
+  white-space:nowrap;
+  flex:0 0 auto;
+}
+.assistant-launcher:hover{background:#f0edf9 !important;color:#293b69 !important;transform:translateY(-1px) !important}
+.assistant-launcher-icon{color:#b44e5c !important;font-size:14px !important}
+.assistant-launcher-label{display:inline !important}
+.assistant-panel{
+  position:fixed !important;
+  top:112px !important;
+  right:clamp(18px,4vw,60px) !important;
+  bottom:auto !important;
+  z-index:40;
+  width:min(370px,calc(100vw - 36px));
+  border:1px solid #e5dfeb;
+}
+@media(max-width:1050px){
+  .assistant-launcher{margin-left:auto}
+  .assistant-panel{top:145px !important;right:18px !important}
+}
+@media(max-width:700px){
+  .assistant-launcher{height:32px !important;padding:0 9px !important;font-size:9px !important}
+  .assistant-panel{top:150px !important;right:12px !important;width:calc(100vw - 24px)}
+}
