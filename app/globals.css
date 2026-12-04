@@ -526,3 +526,22 @@ body{background:radial-gradient(ellipse at 92% 7%,rgba(214,164,75,.09),transpare
   .information-card h2,.information-card h3{font-size:20px}
   .information-note::after{font-size:90px;right:10px;bottom:-30px}
 }
+
+
+/* Editorial photo galleries: real visual storytelling across every section */
+.culture-gallery{display:grid;grid-template-columns:1.18fr .82fr .82fr;gap:14px;margin:34px 0 48px;align-items:stretch}
+.culture-photo{position:relative;min-width:0;height:clamp(170px,22vw,270px);margin:0;overflow:hidden;border-radius:7px 7px 30px 7px;background:#d9d9d2;box-shadow:0 15px 36px rgba(25,39,69,.13);isolation:isolate}
+.culture-photo:first-child{height:clamp(205px,25vw,310px)}
+.culture-photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .4s ease;filter:saturate(.88)}
+.culture-photo:hover img{transform:scale(1.055);filter:saturate(1.08)}
+.culture-photo::after{content:"";position:absolute;inset:35% 0 0;z-index:0;background:linear-gradient(0deg,rgba(12,25,48,.78),transparent);pointer-events:none}
+.culture-photo figcaption{position:absolute;z-index:1;left:17px;right:12px;bottom:16px;color:white;font-size:9px;font-weight:700;letter-spacing:1.5px;text-shadow:0 1px 8px rgba(0,0,0,.3)}
+.culture-photo figcaption span{display:inline-grid;place-items:center;width:23px;height:23px;margin-right:8px;border:1px solid rgba(255,255,255,.65);border-radius:50%;font-size:8px}
+.gallery-research .culture-photo:first-child,.gallery-library .culture-photo:first-child{height:clamp(205px,25vw,310px)}
+.gallery-events .culture-photo-georgia img{object-position:center 58%}
+.gallery-programs .culture-photo-bridge img{object-position:center 42%}
+.gallery-about .culture-photo:first-child{height:clamp(220px,27vw,330px)}
+.gallery-students .culture-photo{height:clamp(180px,21vw,255px)}
+.gallery-contact .culture-photo{height:clamp(155px,18vw,220px)}
+@media(max-width:760px){.culture-gallery{grid-template-columns:1fr 1fr;gap:10px;margin:25px 0 35px}.culture-photo,.culture-photo:first-child,.gallery-about .culture-photo:first-child{height:190px}.culture-photo:first-child{grid-column:1/-1;height:225px}.culture-photo figcaption{left:12px;bottom:12px;font-size:8px;letter-spacing:1px}.culture-photo figcaption span{width:20px;height:20px;margin-right:5px}}
+@media(max-width:420px){.culture-gallery{gap:8px}.culture-photo,.culture-photo:first-child,.gallery-about .culture-photo:first-child{height:155px}.culture-photo:first-child{height:190px}.culture-photo figcaption{font-size:7px;letter-spacing:.6px}}
