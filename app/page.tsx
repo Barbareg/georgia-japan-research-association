@@ -433,11 +433,11 @@ export default function Page() {
 
               <div className="hero-postcard-wall" aria-label="Georgia and Japan in photographs">
                 <figure className="hero-postcard hero-postcard-main">
-                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=90" alt="Traditional Kyoto streetscape in Japan" />
+                  <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1200&q=90" alt="Historic Japanese pagoda and temple architecture in Kyoto" />
                   <figcaption>JAPAN <span>日本</span></figcaption>
                 </figure>
                 <figure className="hero-postcard hero-postcard-side">
-                  <img src="https://places.georgia.travel/_next/image?q=85&url=https%3A%2F%2Fapi-places.georgia.travel%2Fstorage%2Fimages%2F970x620%2F6%2811%29.webp&w=3840" alt="Mountain village and historic towers in Svaneti, Georgia" loading="eager" />
+                  <img src="https://d3w13n53foase7.cloudfront.net/medium_the-bethlehem-churches-at-the-foot-of-narikala-fortress-in-tbilisi-iejq_image.jpg" alt="Historic Bethlehem churches beside Narikala Fortress in Old Tbilisi, Georgia" loading="eager" />
                   <figcaption>GEORGIA <span>საქართველო</span></figcaption>
                 </figure>
                 <div className="hero-postcard-note">RESEARCH · CULTURE · CONNECTION</div>
@@ -471,11 +471,11 @@ export default function Page() {
               </div>
               <div className="journey-cards">
                 <button className="journey-card journey-card-japan" onClick={() => navigate("about")}>
-                  <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1100&q=90" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                  <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=90" alt="Historic Kyoto street and traditional Japanese architecture" loading="lazy" />
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
-                  <img src="https://geotraveltours.com/uploads/post/og_svaneti-towers.webp" alt="ისტორიული სვანური კოშკები უშგულში, საქართველო" loading="lazy" />
+                  <img src="https://static.wixstatic.com/media/86ae7d_6db67ad3fe604893a48520cf19b778a2~mv2.jpg/v1/fill/w_980%2Ch_1225%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/86ae7d_6db67ad3fe604893a48520cf19b778a2~mv2.jpg" alt="Ananuri historic fortress and church in Georgia" loading="lazy" />
                   <span className="journey-card-label">02 / GEORGIA</span><strong>{lang === "ka" ? "ქართული მემკვიდრეობა" : lang === "ja" ? "ジョージアの遺産" : "Georgian heritage"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-academic" onClick={() => navigate("research")}>
