@@ -565,7 +565,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
                 <figcaption><span>03</span> SHARED HORIZONS</figcaption>
               </figure>
             </div>
@@ -750,7 +750,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1100&q=85" alt="Academic library and research books" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1100&q=85" alt="Academic library and research books" loading="lazy" />
                 <figcaption><span>03</span> RESEARCH · LEARNING</figcaption>
               </figure>
             </div>
@@ -819,7 +819,7 @@ export default function Page() {
 
             <div className="culture-gallery gallery-programs" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
@@ -827,7 +827,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1100&q=85" alt="Japanese temple and traditional architecture" loading="lazy" />
                 <figcaption><span>03</span> SHARED HORIZONS</figcaption>
               </figure>
             </div>
@@ -902,7 +902,6 @@ export default function Page() {
             </div>
 
             <div className="quote-band">
-              <span>GJRA</span>
               <p>{c.discoverBody}</p>
               <i>GEORGIA × JAPAN</i>
             </div>
@@ -931,7 +930,7 @@ export default function Page() {
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1100&q=85" alt="Academic library and research books" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1455390582262-044c6de8a77c?auto=format&fit=crop&w=1100&q=85" alt="Academic library and research books" loading="lazy" />
                 <figcaption><span>03</span> RESEARCH · LEARNING</figcaption>
               </figure>
             </div>
@@ -972,7 +971,7 @@ export default function Page() {
 
             <div className="culture-gallery gallery-contact" aria-label="Georgia and Japan cultural photography">
               <figure className="culture-photo culture-photo-japan">
-                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?auto=format&fit=crop&w=1100&q=85" alt="Traditional Kyoto street in Japan" loading="lazy" />
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
