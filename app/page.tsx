@@ -561,7 +561,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_and_Narikala,_Tbilisi.jpg" alt="Old Town and Narikala, Tbilisi, Georgia" loading="lazy" />
+                <img src="https://media.assettype.com/outlooktraveller/2024-01/a8c8a32f-861f-481d-a037-8ac11edabb41/shutterstock_280828427.jpg?auto=format%2Ccompress&dpr=1.0&fit=max&format=webp&w=801" alt="Historic skyline of Tbilisi and Narikala Fortress, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -975,11 +975,11 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Svan_towers_in_Ushguli.JPG" alt="Historic Svan towers in Ushguli, Georgia" loading="lazy" />
+                <img src="https://www.pelago.com/img/products/GE-Georgia/old-tbilisi-tour-private-walking-tour-with-wine-tasting/7f52b186-c80d-4d76-a2de-138f9c05f0cb_old-tbilisi-tour-private-walking-tour-with-wine-tasting.jpg" alt="Old Tbilisi illuminated at dusk, Georgia" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
-                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Fushimi_Inari-taisha_1.jpg" alt="Fushimi Inari-taisha shrine in Kyoto, Japan" loading="lazy" />
+                <img src="https://www.gotokyo.org/en/see-and-do/images/img_2.jpg" alt="Tokyo Tower and the illuminated Tokyo skyline at night, Japan" loading="lazy" />
                 <figcaption><span>03</span> JAPAN · HERITAGE</figcaption>
               </figure>
             </div>
