@@ -1085,7 +1085,7 @@ export default function Page() {
         </a>
 
         <span>{c.footer}</span>
-        <span>© 2026 GJRA</span>
+        <span>© 2026 Georgia–Japan Research Association</span>
       </footer>
     </div>
   );
