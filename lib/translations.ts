@@ -18,6 +18,8 @@ type Dict = {
     home: string;
     articles: string;
     research: string;
+    programs: string;
+    events: string;
     about: string;
     students: string;
     contact: string;
@@ -25,6 +27,8 @@ type Dict = {
   hero: { title: string; mission: string };
   articles: { title: string; empty: string };
   research: { title: string; body: string; button: string };
+  programs: { title: string; body: string; empty: string };
+  events: { title: string; body: string; empty: string };
   about: { title: string; body: string };
   students: { title: string; body: string };
   contact: { title: string; empty: string };
@@ -36,6 +40,8 @@ export const translations: Record<Lang, Dict> = {
       home: "Home",
       articles: "Articles",
       research: "Research",
+      programs: "Programs",
+      events: "Events",
       about: "About",
       students: "For Students",
       contact: "Contact",
@@ -53,6 +59,16 @@ export const translations: Record<Lang, Dict> = {
       title: "Research resources",
       body: "Explore academic publications and reliable sources about Japan and Georgia.",
       button: "Explore publications",
+    },
+    programs: {
+      title: "Programs",
+      body: "Discover the association’s academic, educational, and cultural programs and learn how to participate.",
+      empty: "Program information will be published here soon.",
+    },
+    events: {
+      title: "Events",
+      body: "Find information about the association’s upcoming and past events, including dates, locations, and details.",
+      empty: "Event information will be published here soon.",
     },
     about: {
       title: "About the Association",
@@ -73,6 +89,8 @@ export const translations: Record<Lang, Dict> = {
       home: "მთავარი",
       articles: "სტატიები",
       research: "კვლევა",
+      programs: "პროგრამები",
+      events: "ივენთები",
       about: "ჩვენ შესახებ",
       students: "სტუდენტებისთვის",
       contact: "კონტაქტი",
@@ -90,6 +108,16 @@ export const translations: Record<Lang, Dict> = {
       title: "კვლევითი რესურსები",
       body: "აღმოაჩინეთ სამეცნიერო პუბლიკაციები და სანდო წყაროები იაპონიისა და საქართველოს შესახებ.",
       button: "პუბლიკაციების ნახვა",
+    },
+    programs: {
+      title: "პროგრამები",
+      body: "გაეცანით ასოციაციის აკადემიურ, საგანმანათლებლო და კულტურულ პროგრამებს და მონაწილეობის შესაძლებლობებს.",
+      empty: "პროგრამების შესახებ ინფორმაცია მალე გამოქვეყნდება.",
+    },
+    events: {
+      title: "ივენთები",
+      body: "იხილეთ ასოციაციის დაგეგმილი და ჩატარებული ღონისძიებები, მათი თარიღები, ადგილმდებარეობა და დეტალები.",
+      empty: "ღონისძიებების შესახებ ინფორმაცია მალე გამოქვეყნდება.",
     },
     about: {
       title: "ასოციაციის შესახებ",
@@ -110,6 +138,8 @@ export const translations: Record<Lang, Dict> = {
       home: "ホーム",
       articles: "論文",
       research: "研究",
+      programs: "プログラム",
+      events: "イベント",
       about: "協会について",
       students: "学生・若手研究者の方へ",
       contact: "お問い合わせ",
@@ -127,6 +157,16 @@ export const translations: Record<Lang, Dict> = {
       title: "研究資料",
       body: "日本とジョージアに関する学術論文や信頼できる資料をご覧ください。",
       button: "論文を見る",
+    },
+    programs: {
+      title: "プログラム",
+      body: "協会の学術、教育、文化プログラムや参加方法をご紹介します。",
+      empty: "プログラムの情報は近日中に公開されます。",
+    },
+    events: {
+      title: "イベント",
+      body: "協会の今後および過去のイベントについて、日程、場所、詳細をご覧いただけます。",
+      empty: "イベント情報は近日中に公開されます。",
     },
     about: {
       title: "協会について",
