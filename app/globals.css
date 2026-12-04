@@ -1086,3 +1086,15 @@ body{background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-s
   .hero-postcard-wall{width:min(88vw,390px);height:260px;margin:8px auto 20px}
   .inner-page{padding-top:42px;padding-bottom:54px}
 }
+
+
+.student-opportunities { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 35px 0 28px; }
+.student-opportunity { position: relative; min-height: 235px; padding: 34px; background: #f0f1ed; border-top: 2px solid var(--red); transition: transform .25s ease, box-shadow .25s ease; }
+.student-opportunity:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(20, 35, 45, .08); }
+.opportunity-number { color: var(--red); font-size: 9px; letter-spacing: 1.7px; font-weight: 700; }
+.student-opportunity h2 { margin: 25px 0 13px; color: var(--navy); font-family: Georgia, serif; font-size: clamp(22px, 2.5vw, 31px); font-weight: 400; line-height: 1.2; }
+.student-opportunity p { max-width: 570px; color: var(--muted); font-size: 13px; line-height: 1.85; }
+@media (max-width: 700px) {
+  .student-opportunities { grid-template-columns: 1fr; gap: 13px; }
+  .student-opportunity { min-height: 0; padding: 26px; }
+}
