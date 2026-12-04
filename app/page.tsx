@@ -416,7 +416,7 @@ export default function Page() {
                   <figcaption>JAPAN <span>日本</span></figcaption>
                 </figure>
                 <figure className="hero-postcard hero-postcard-side">
-                  <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=900&q=88" alt="Caucasus mountains in Georgia" />
+                  <div className="hero-georgia-art" role="img" aria-label="Abstract Georgian-inspired colors" />
                   <figcaption>GEORGIA <span>საქართველო</span></figcaption>
                 </figure>
                 <div className="hero-postcard-stamp">GJRA<br/><span>TBILISI × TOKYO</span></div>
@@ -455,7 +455,7 @@ export default function Page() {
                   <span className="journey-card-label">01 / JAPAN</span><strong>{lang === "ka" ? "იაპონური კულტურა" : lang === "ja" ? "日本文化" : "Japanese culture"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-georgia" onClick={() => navigate("about")}>
-                  <img src="https://images.unsplash.com/photo-1547448415-e9f5b28e570d?auto=format&fit=crop&w=1000&q=85" alt="Historic architecture in Tbilisi, Georgia" loading="lazy" />
+                  <div className="journey-georgia-art" role="img" aria-label="Abstract Georgian-inspired colors" />
                   <span className="journey-card-label">02 / GEORGIA</span><strong>{lang === "ka" ? "ქართული მემკვიდრეობა" : lang === "ja" ? "ジョージアの遺産" : "Georgian heritage"}</strong><i>↗</i>
                 </button>
                 <button className="journey-card journey-card-academic" onClick={() => navigate("research")}>
@@ -521,7 +521,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -706,7 +706,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -740,7 +740,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -783,7 +783,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -838,7 +838,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -887,7 +887,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
@@ -936,7 +936,7 @@ export default function Page() {
                 <figcaption><span>01</span> JAPAN · CULTURE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-georgia">
-                <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape in Georgia" loading="lazy" />
+                <img src="/images/japanese-wave.jpg" alt="Japanese wave artwork used as a decorative cultural motif" loading="lazy" />
                 <figcaption><span>02</span> GEORGIA · HERITAGE</figcaption>
               </figure>
               <figure className="culture-photo culture-photo-bridge">
